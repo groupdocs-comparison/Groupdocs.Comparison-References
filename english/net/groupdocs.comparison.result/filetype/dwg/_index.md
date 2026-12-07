@@ -6,6 +6,7 @@ type: docs
 weight: 350
 url: /net/groupdocs.comparison.result/filetype/dwg/
 ---
+
 ## FileType.DWG field
 
 Autodesk Design Data Formats

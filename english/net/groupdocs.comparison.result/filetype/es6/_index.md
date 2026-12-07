@@ -6,6 +6,7 @@ type: docs
 weight: 410
 url: /net/groupdocs.comparison.result/filetype/es6/
 ---
+
 ## FileType.ES6 field
 
 JavaScript standardised scripting language format

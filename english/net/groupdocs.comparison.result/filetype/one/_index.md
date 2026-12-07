@@ -6,6 +6,7 @@ type: docs
 weight: 880
 url: /net/groupdocs.comparison.result/filetype/one/
 ---
+
 ## FileType.ONE field
 
 Microsoft OneNote Document

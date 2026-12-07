@@ -6,6 +6,7 @@ type: docs
 weight: 1360
 url: /net/groupdocs.comparison.result/filetype/unknown/
 ---
+
 ## FileType.UNKNOWN field
 
 Unknown type

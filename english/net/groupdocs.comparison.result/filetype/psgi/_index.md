@@ -6,6 +6,7 @@ type: docs
 weight: 1130
 url: /net/groupdocs.comparison.result/filetype/psgi/
 ---
+
 ## FileType.PSGI field
 
 Interface between web servers and web applications and frameworks written in the Perl programming

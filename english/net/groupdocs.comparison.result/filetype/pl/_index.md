@@ -6,6 +6,7 @@ type: docs
 weight: 990
 url: /net/groupdocs.comparison.result/filetype/pl/
 ---
+
 ## FileType.PL field
 
 Perl Programming Language format

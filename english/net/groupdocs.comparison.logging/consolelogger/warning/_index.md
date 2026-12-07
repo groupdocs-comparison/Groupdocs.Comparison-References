@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.logging/consolelogger/warning/
 ---
+
 ## ConsoleLogger.Warning method
 
 Logs warning message.

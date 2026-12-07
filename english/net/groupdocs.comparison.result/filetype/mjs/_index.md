@@ -6,6 +6,7 @@ type: docs
 weight: 750
 url: /net/groupdocs.comparison.result/filetype/mjs/
 ---
+
 ## FileType.MJS field
 
 Extension for EcmaScript (ES) module files

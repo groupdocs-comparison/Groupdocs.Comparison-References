@@ -6,6 +6,7 @@ type: docs
 weight: 1460
 url: /net/groupdocs.comparison.result/filetype/xlsm/
 ---
+
 ## FileType.XLSM field
 
 Microsoft Excel Macro-Enabled Worksheet

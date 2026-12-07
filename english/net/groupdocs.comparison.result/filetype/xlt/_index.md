@@ -6,6 +6,7 @@ type: docs
 weight: 1480
 url: /net/groupdocs.comparison.result/filetype/xlt/
 ---
+
 ## FileType.XLT field
 
 Microsoft Excel template

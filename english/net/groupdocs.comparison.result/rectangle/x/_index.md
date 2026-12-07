@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.result/rectangle/x/
 ---
+
 ## Rectangle.X property
 
 X coordinate

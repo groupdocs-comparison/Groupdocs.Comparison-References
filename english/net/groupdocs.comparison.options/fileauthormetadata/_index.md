@@ -3,9 +3,10 @@ title: FileAuthorMetadata
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Information about documents author metadata.
 type: docs
-weight: 250
+weight: 270
 url: /net/groupdocs.comparison.options/fileauthormetadata/
 ---
+
 ## FileAuthorMetadata class
 
 Information about document's author metadata.

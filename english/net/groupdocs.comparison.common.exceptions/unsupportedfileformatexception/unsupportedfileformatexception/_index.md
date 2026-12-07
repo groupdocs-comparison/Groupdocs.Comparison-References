@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.common.exceptions/unsupportedfileformatexception/unsupportedfileformatexception/
 ---
+
 ## UnsupportedFileFormatException() {#constructor}
 
 Initializes a new instance of [`UnsupportedFileFormatException`](../../unsupportedfileformatexception) class.

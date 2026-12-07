@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.result/changeinfo/column/
 ---
+
 ## ChangeInfo.Column property
 
 Zero-based column index of the changed cell. Populated for Cells comparer (XLSX, CSV, ODS, etc.), null otherwise.

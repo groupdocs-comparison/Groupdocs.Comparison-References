@@ -6,6 +6,7 @@ type: docs
 weight: 120
 url: /net/groupdocs.comparison/comparer/getchanges/
 ---
+
 ## GetChanges() {#getchanges}
 
 Gets list of changes between source and target file(s).

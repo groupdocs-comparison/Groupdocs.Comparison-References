@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison.options/wordcompareoptions/leavegaps/
 ---
+
 ## WordCompareOptions.LeaveGaps property
 
 Gets or sets whether empty lines are left in place of inserted or deleted content to preserve layout and line count; used with [`ShowInsertedContent`](../../compareoptions/showinsertedcontent) and [`ShowDeletedContent`](../../compareoptions/showdeletedcontent).

@@ -6,6 +6,7 @@ type: docs
 weight: 1110
 url: /net/groupdocs.comparison.result/filetype/pptx/
 ---
+
 ## FileType.PPTX field
 
 Microsoft PowerPoint Presentation

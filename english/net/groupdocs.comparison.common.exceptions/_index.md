@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.common.exceptions/
 ---
+
 The namespace provides different exception classes.
 
 ## Classes

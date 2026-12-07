@@ -6,6 +6,7 @@ type: docs
 weight: 80
 url: /net/groupdocs.comparison.result/changeinfo/id/
 ---
+
 ## ChangeInfo.Id property
 
 Id of change.

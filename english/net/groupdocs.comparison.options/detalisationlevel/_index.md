@@ -3,9 +3,10 @@ title: DetalisationLevel
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Specifies the level of comparison details.
 type: docs
-weight: 230
+weight: 400
 url: /net/groupdocs.comparison.options/detalisationlevel/
 ---
+
 ## DetalisationLevel enumeration
 
 Specifies the level of comparison details.
@@ -19,8 +20,8 @@ public enum DetalisationLevel
 | Name | Value | Description |
 | --- | --- | --- |
 | Low | `0` | Low level. Provides the best speed comparison sacrificing comparison quality. Comparison is perfromed per-word. |
-| Middle | `1` | Middle level. A reasonable compromise between comparison speed and quality. Comparison is perfromed per-character, but ignoring character case and spaces count. |
-| High | `2` | High level. The best comparison quality, but the lowest speed. Comparison is perfromed per-character considering character case and spaces count. |
+| Middle | `1` | Middle level. A reasonable compromise between comparison speed and quality. Comparison is perfromed per-character, but ignoring spaces count. |
+| High | `2` | High level. The best comparison quality, but the lowest speed. Comparison is perfromed per-character considering spaces count. |
 
 ### See Also
 

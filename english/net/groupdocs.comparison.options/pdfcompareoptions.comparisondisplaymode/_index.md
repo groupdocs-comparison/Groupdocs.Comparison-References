@@ -3,9 +3,10 @@ title: PdfCompareOptions.ComparisonDisplayMode
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Controls how Pdf comparison result document is laid out.
 type: docs
-weight: 400
+weight: 590
 url: /net/groupdocs.comparison.options/pdfcompareoptions.comparisondisplaymode/
 ---
+
 ## PdfCompareOptions.ComparisonDisplayMode enumeration
 
 Controls how Pdf comparison result document is laid out.

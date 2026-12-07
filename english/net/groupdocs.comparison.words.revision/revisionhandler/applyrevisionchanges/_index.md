@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.words.revision/revisionhandler/applyrevisionchanges/
 ---
+
 ## ApplyRevisionChanges(ApplyRevisionOptions) {#applyrevisionchanges}
 
 Processes changes in revisions and applies them to the same file from which the revisions were taken.

@@ -6,6 +6,7 @@ type: docs
 weight: 210
 url: /net/groupdocs.comparison.result/filetype/csx/
 ---
+
 ## FileType.CSX field
 
 CSharp script file format

@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.options/previewoptions/previewformat/
 ---
+
 ## PreviewOptions.PreviewFormat property
 
 Preview image format.

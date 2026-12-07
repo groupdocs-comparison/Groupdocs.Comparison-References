@@ -6,6 +6,7 @@ type: docs
 weight: 1240
 url: /net/groupdocs.comparison.result/filetype/rtf/
 ---
+
 ## FileType.RTF field
 
 Rich Text Document

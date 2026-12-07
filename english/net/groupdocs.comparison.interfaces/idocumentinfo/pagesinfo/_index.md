@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.interfaces/idocumentinfo/pagesinfo/
 ---
+
 ## IDocumentInfo.PagesInfo property
 
 Pages Information (Page Number, Width, Height).

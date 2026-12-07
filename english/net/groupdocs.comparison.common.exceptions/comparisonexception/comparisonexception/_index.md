@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.common.exceptions/comparisonexception/comparisonexception/
 ---
+
 ## ComparisonException() {#constructor}
 
 Initializes a new instance of the [`ComparisonException`](../../comparisonexception) class.

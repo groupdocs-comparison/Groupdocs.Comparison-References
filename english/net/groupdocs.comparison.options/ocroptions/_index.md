@@ -3,9 +3,10 @@ title: OcrOptions
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Options for comparing images by the text recognized in them instead of by their pixels.
 type: docs
-weight: 340
+weight: 330
 url: /net/groupdocs.comparison.options/ocroptions/
 ---
+
 ## OcrOptions class
 
 Options for comparing images by the text recognized in them instead of by their pixels.

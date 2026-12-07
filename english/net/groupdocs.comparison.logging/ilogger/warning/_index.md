@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.logging/ilogger/warning/
 ---
+
 ## ILogger.Warning method
 
 Warning message.

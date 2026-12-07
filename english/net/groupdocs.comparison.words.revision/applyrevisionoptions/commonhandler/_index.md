@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.words.revision/applyrevisionoptions/commonhandler/
 ---
+
 ## ApplyRevisionOptions.CommonHandler property
 
 Indicates whether to apply one action for all revisions

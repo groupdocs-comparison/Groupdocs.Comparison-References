@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.options/fileauthormetadata/fileauthormetadata/
 ---
+
 ## FileAuthorMetadata constructor
 
 Initializes a new instance of the [`FileAuthorMetadata`](../../fileauthormetadata) class.

@@ -6,6 +6,7 @@ type: docs
 weight: 80
 url: /net/groupdocs.comparison.options/stylesettings/isstrikethrough/
 ---
+
 ## StyleSettings.IsStrikethrough property
 
 Gets or sets a value indicating whether strike through.

@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.options/previewoptions/previewoptions/
 ---
+
 ## PreviewOptions(CreatePageStream) {#constructor}
 
 Initializes a new instance of [`PreviewOptions`](../../previewoptions) class.

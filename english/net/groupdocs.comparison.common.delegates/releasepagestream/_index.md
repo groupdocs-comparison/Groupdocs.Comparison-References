@@ -3,9 +3,10 @@ title: ReleasePageStream
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Delegate which defines method to release output page preview stream used by PreviewOptions../groupdocs.comparison.options/previewoptions.
 type: docs
-weight: 30
+weight: 570
 url: /net/groupdocs.comparison.common.delegates/releasepagestream/
 ---
+
 ## ReleasePageStream delegate
 
 Delegate which defines method to release output page preview stream used by [`PreviewOptions`](../../groupdocs.comparison.options/previewoptions).

@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/size/width/
 ---
+
 ## Size.Width property
 
 Width of original document.

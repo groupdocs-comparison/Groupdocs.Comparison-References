@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.result/pageinfo/pageinfo/
 ---
+
 ## PageInfo constructor
 
 Create new Instance of PageInfo

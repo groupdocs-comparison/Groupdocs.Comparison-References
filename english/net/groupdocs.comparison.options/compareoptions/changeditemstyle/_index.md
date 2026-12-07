@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.options/compareoptions/changeditemstyle/
 ---
+
 ## CompareOptions.ChangedItemStyle property
 
 Describes style for changed components.

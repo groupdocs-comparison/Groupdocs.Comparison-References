@@ -6,6 +6,7 @@ type: docs
 weight: 70
 url: /net/groupdocs.comparison.result/changeinfo/componenttype/
 ---
+
 ## ChangeInfo.ComponentType property
 
 Type of changed component.

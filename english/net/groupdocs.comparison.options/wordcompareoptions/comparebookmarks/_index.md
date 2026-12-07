@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/wordcompareoptions/comparebookmarks/
 ---
+
 ## WordCompareOptions.CompareBookmarks property
 
 Gets or sets whether bookmarks in the source and target documents are compared and differences included in the result.

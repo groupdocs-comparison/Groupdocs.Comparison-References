@@ -3,9 +3,10 @@ title: PageInfo
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Represents information about pages size and number.
 type: docs
-weight: 530
+weight: 150
 url: /net/groupdocs.comparison.result/pageinfo/
 ---
+
 ## PageInfo class
 
 Represents information about page's size and number.

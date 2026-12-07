@@ -6,6 +6,7 @@ type: docs
 weight: 300
 url: /net/groupdocs.comparison.result/filetype/docx/
 ---
+
 ## FileType.DOCX field
 
 Microsoft Word Document

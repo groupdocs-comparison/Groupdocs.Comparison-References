@@ -6,6 +6,7 @@ type: docs
 weight: 610
 url: /net/groupdocs.comparison.result/filetype/jshintrc/
 ---
+
 ## FileType.JSHINTRC field
 
 JavaScript code quality tool

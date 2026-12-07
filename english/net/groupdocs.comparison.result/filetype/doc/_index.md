@@ -6,6 +6,7 @@ type: docs
 weight: 280
 url: /net/groupdocs.comparison.result/filetype/doc/
 ---
+
 ## FileType.DOC field
 
 Microsoft Word 97-2003 Document

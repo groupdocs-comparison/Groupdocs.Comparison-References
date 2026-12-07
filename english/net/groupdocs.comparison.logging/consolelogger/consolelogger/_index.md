@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.logging/consolelogger/consolelogger/
 ---
+
 ## ConsoleLogger constructor
 
 The default constructor.

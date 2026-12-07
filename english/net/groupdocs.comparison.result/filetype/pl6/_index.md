@@ -6,6 +6,7 @@ type: docs
 weight: 1000
 url: /net/groupdocs.comparison.result/filetype/pl6/
 ---
+
 ## FileType.PL6 field
 
 Perl Programming Language format

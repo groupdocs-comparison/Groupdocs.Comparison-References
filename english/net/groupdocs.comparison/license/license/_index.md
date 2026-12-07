@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison/license/license/
 ---
+
 ## License constructor
 
 The default constructor.

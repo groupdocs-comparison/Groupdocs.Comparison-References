@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.interfaces/idocumentinfo/pagecount/
 ---
+
 ## IDocumentInfo.PageCount property
 
 Number of pages in document.

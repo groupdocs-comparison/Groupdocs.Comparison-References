@@ -6,6 +6,7 @@ type: docs
 weight: 110
 url: /net/groupdocs.comparison.options/stylesettings/shapecolor/
 ---
+
 ## StyleSettings.ShapeColor property
 
 Gets or sets the shape color. If not set, then the FontColor color is used.

@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison/license/setlicense/
 ---
+
 ## SetLicense(Stream) {#setlicense}
 
 Licenses the component using license stream.

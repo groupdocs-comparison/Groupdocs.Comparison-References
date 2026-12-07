@@ -6,6 +6,7 @@ type: docs
 weight: 90
 url: /net/groupdocs.comparison.result/
 ---
+
 The namespace provides classes which represents the comparison results.
 
 ## Classes

@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.result/rectangle/width/
 ---
+
 ## Rectangle.Width property
 
 Width

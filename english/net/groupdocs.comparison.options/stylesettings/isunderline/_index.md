@@ -6,6 +6,7 @@ type: docs
 weight: 90
 url: /net/groupdocs.comparison.options/stylesettings/isunderline/
 ---
+
 ## StyleSettings.IsUnderline property
 
 Gets or sets a value indicating whether this is underline.

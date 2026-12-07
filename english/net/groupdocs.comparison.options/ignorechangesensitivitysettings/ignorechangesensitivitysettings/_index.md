@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.options/ignorechangesensitivitysettings/ignorechangesensitivitysettings/
 ---
+
 ## IgnoreChangeSensitivitySettings constructor
 
 The default constructor.

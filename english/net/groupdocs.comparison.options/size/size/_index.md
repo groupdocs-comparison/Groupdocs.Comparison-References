@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.options/size/size/
 ---
+
 ## Size constructor
 
 The default constructor.

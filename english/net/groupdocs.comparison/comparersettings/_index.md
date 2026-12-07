@@ -3,9 +3,10 @@ title: ComparerSettings
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Defines settings for customizing Comparer./comparer behaviour.
 type: docs
-weight: 110
+weight: 20
 url: /net/groupdocs.comparison/comparersettings/
 ---
+
 ## ComparerSettings class
 
 Defines settings for customizing [`Comparer`](../comparer) behaviour.

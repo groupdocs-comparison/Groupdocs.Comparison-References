@@ -6,6 +6,7 @@ type: docs
 weight: 1350
 url: /net/groupdocs.comparison.result/filetype/txt/
 ---
+
 ## FileType.TXT field
 
 Plain Text Document

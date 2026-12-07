@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.options/stylesettings/stylesettings/
 ---
+
 ## StyleSettings constructor
 
 Initializes a new instance of the [`StyleSettings`](../../stylesettings) class.

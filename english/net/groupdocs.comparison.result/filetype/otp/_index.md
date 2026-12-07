@@ -6,6 +6,7 @@ type: docs
 weight: 890
 url: /net/groupdocs.comparison.result/filetype/otp/
 ---
+
 ## FileType.OTP field
 
 OpenDocument Presentation Template

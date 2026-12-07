@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.options/saveoptions/saveoptions/
 ---
+
 ## SaveOptions constructor
 
 Initializes a new instance of the [`SaveOptions`](../../saveoptions) class.

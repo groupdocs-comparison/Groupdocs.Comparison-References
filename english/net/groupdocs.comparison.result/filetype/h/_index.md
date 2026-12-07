@@ -6,6 +6,7 @@ type: docs
 weight: 490
 url: /net/groupdocs.comparison.result/filetype/h/
 ---
+
 ## FileType.H field
 
 C-Based header files contain definitions of Functions and Variables

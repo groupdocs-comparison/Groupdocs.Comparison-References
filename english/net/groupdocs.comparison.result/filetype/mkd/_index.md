@@ -6,6 +6,7 @@ type: docs
 weight: 770
 url: /net/groupdocs.comparison.result/filetype/mkd/
 ---
+
 ## FileType.MKD field
 
 Markdown Language format

@@ -6,6 +6,7 @@ type: docs
 weight: 1530
 url: /net/groupdocs.comparison.result/filetype/extension/
 ---
+
 ## FileType.Extension property
 
 File extention

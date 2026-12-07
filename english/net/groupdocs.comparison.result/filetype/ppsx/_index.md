@@ -6,6 +6,7 @@ type: docs
 weight: 1090
 url: /net/groupdocs.comparison.result/filetype/ppsx/
 ---
+
 ## FileType.PPSX field
 
 Microsoft PowerPoint Slide Show

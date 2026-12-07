@@ -6,6 +6,7 @@ type: docs
 weight: 120
 url: /net/groupdocs.comparison.result/changeinfo/stylechanges/
 ---
+
 ## ChangeInfo.StyleChanges property
 
 Array of style changes.

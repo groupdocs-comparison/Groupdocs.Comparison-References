@@ -6,6 +6,7 @@ type: docs
 weight: 220
 url: /net/groupdocs.comparison.result/filetype/ctp/
 ---
+
 ## FileType.CTP field
 
 CakePHP Template format

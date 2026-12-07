@@ -6,6 +6,7 @@ type: docs
 weight: 290
 url: /net/groupdocs.comparison.result/filetype/docm/
 ---
+
 ## FileType.DOCM field
 
 Microsoft Word Macro-Enabled Document

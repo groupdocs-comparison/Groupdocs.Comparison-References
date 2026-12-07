@@ -6,6 +6,7 @@ type: docs
 weight: 1060
 url: /net/groupdocs.comparison.result/filetype/pot/
 ---
+
 ## FileType.POT field
 
 Microsoft PowerPoint template

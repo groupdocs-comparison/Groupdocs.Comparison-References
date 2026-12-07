@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison/document/document/
 ---
+
 ## Document(Stream) {#constructor}
 
 Initializes new instance of [`Document`](../../document) class.

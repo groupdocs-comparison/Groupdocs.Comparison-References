@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.result/filetype/asm/
 ---
+
 ## FileType.ASM field
 
 ASM format

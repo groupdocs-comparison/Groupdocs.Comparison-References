@@ -6,6 +6,7 @@ type: docs
 weight: 620
 url: /net/groupdocs.comparison.result/filetype/jsmap/
 ---
+
 ## FileType.JSMAP field
 
 JSON file that contains information on how to translate code back to source code

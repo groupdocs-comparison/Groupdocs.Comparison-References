@@ -6,6 +6,7 @@ type: docs
 weight: 200
 url: /net/groupdocs.comparison.options/calculatecoordinatesmodeenumeration/
 ---
+
 ## CalculateCoordinatesModeEnumeration enumeration
 
 Enumerates the type of coordinates calculation.

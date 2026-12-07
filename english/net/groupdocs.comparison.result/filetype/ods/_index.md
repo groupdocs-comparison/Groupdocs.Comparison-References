@@ -6,6 +6,7 @@ type: docs
 weight: 860
 url: /net/groupdocs.comparison.result/filetype/ods/
 ---
+
 ## FileType.ODS field
 
 OpenDocument Spreadsheet

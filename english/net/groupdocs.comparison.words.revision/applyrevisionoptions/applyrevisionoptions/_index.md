@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.words.revision/applyrevisionoptions/applyrevisionoptions/
 ---
+
 ## ApplyRevisionOptions constructor
 
 The default constructor.

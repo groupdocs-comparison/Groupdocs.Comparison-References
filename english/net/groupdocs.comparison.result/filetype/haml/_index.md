@@ -6,6 +6,7 @@ type: docs
 weight: 500
 url: /net/groupdocs.comparison.result/filetype/haml/
 ---
+
 ## FileType.HAML field
 
 Markup language for simplified HTML generation

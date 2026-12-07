@@ -6,6 +6,7 @@ type: docs
 weight: 110
 url: /net/groupdocs.comparison.result/changeinfo/sourcetext/
 ---
+
 ## ChangeInfo.SourceText property
 
 Changed text of source document.

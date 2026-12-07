@@ -6,6 +6,7 @@ type: docs
 weight: 200
 url: /net/groupdocs.comparison.result/filetype/csv/
 ---
+
 ## FileType.CSV field
 
 Comma Separated Values File

@@ -6,6 +6,7 @@ type: docs
 weight: 1380
 url: /net/groupdocs.comparison.result/filetype/vim/
 ---
+
 ## FileType.VIM field
 
 Vim source code file format

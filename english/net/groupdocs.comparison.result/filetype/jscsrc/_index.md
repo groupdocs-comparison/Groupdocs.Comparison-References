@@ -6,6 +6,7 @@ type: docs
 weight: 600
 url: /net/groupdocs.comparison.result/filetype/jscsrc/
 ---
+
 ## FileType.JSCSRC field
 
 JavaScript configuration file format

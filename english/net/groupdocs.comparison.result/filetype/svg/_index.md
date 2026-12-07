@@ -6,6 +6,7 @@ type: docs
 weight: 1330
 url: /net/groupdocs.comparison.result/filetype/svg/
 ---
+
 ## FileType.SVG field
 
 Scalar Vector Graphics

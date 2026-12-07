@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.interfaces/
 ---
+
 The namespace provides interfaces to instantiate output objects.
 
 ## Interfaces

@@ -3,9 +3,10 @@ title: PagesSetup
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Specifies which pages to include in the comparison.
 type: docs
-weight: 360
+weight: 350
 url: /net/groupdocs.comparison.options/pagessetup/
 ---
+
 ## PagesSetup class
 
 Specifies which pages to include in the comparison.

@@ -6,6 +6,7 @@ type: docs
 weight: 100
 url: /net/groupdocs.comparison.words.revision/
 ---
+
 The namespace provides classes for working with revisions in WORD format file.
 
 ## Classes

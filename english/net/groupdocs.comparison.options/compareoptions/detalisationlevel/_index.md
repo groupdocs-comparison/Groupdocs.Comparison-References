@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison.options/compareoptions/detalisationlevel/
 ---
+
 ## CompareOptions.DetalisationLevel property
 
 Gets or sets the comparison detail level.

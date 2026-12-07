@@ -3,9 +3,10 @@ title: StyleSettings
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Style settings. Allows to define style rules for changes. Used in CompareOptions./compareoptions class.
 type: docs
-weight: 460
+weight: 430
 url: /net/groupdocs.comparison.options/stylesettings/
 ---
+
 ## StyleSettings class
 
 Style settings. Allows to define style rules for changes. Used in [`CompareOptions`](../compareoptions) class.

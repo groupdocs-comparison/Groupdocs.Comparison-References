@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/previewoptions/createpagestream/
 ---
+
 ## PreviewOptions.CreatePageStream property
 
 Delegate which defines method to create output page preview stream.

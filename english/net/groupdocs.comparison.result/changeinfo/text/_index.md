@@ -6,6 +6,7 @@ type: docs
 weight: 140
 url: /net/groupdocs.comparison.result/changeinfo/text/
 ---
+
 ## ChangeInfo.Text property
 
 Text value of change.

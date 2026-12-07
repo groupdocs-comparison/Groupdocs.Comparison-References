@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/stylesettings/boardercolor/
 ---
+
 ## StyleSettings.BoarderColor property
 
 Gets or sets the boarder color. If not set, then the FontColor color is used.

@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.options/stylesettings/highlightcolor/
 ---
+
 ## StyleSettings.HighlightColor property
 
 Gets or sets the highlight color.

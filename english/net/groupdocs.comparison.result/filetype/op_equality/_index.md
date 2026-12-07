@@ -6,6 +6,7 @@ type: docs
 weight: 1590
 url: /net/groupdocs.comparison.result/filetype/op_equality/
 ---
+
 ## FileType Equality operator
 
 Operator overload

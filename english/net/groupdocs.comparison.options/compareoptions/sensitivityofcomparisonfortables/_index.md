@@ -3,9 +3,10 @@ title: SensitivityOfComparisonForTables
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Gets or sets a sensitivity of comparison for tables.
 type: docs
-weight: 230
+weight: 240
 url: /net/groupdocs.comparison.options/compareoptions/sensitivityofcomparisonfortables/
 ---
+
 ## CompareOptions.SensitivityOfComparisonForTables property
 
 Gets or sets a sensitivity of comparison for tables.

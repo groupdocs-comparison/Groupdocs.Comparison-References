@@ -6,6 +6,7 @@ type: docs
 weight: 560
 url: /net/groupdocs.comparison.result/filetype/ipy/
 ---
+
 ## FileType.IPY field
 
 IPython Script format

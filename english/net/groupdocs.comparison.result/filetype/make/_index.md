@@ -6,6 +6,7 @@ type: docs
 weight: 660
 url: /net/groupdocs.comparison.result/filetype/make/
 ---
+
 ## FileType.MAKE field
 
 Makefile is a file containing a set of directives used by a make build automation tool to generate a target/goal

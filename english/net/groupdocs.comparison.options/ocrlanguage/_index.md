@@ -3,9 +3,10 @@ title: OcrLanguage
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Defines the languages used for optical character recognition OCR.
 type: docs
-weight: 330
+weight: 320
 url: /net/groupdocs.comparison.options/ocrlanguage/
 ---
+
 ## OcrLanguage enumeration
 
 Defines the languages used for optical character recognition (OCR).

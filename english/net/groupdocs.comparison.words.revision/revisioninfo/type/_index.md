@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.words.revision/revisioninfo/type/
 ---
+
 ## RevisionInfo.Type property
 
 RevisionHandler type, depending on the type the Action (accept or reject) logic changes.

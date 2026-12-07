@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison/comparersettings/logger/
 ---
+
 ## ComparerSettings.Logger property
 
 Logger implementation.

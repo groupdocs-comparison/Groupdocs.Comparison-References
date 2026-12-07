@@ -6,6 +6,7 @@ type: docs
 weight: 1150
 url: /net/groupdocs.comparison.result/filetype/pyi/
 ---
+
 ## FileType.PYI field
 
 Python Interface file format

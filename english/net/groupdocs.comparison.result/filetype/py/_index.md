@@ -6,6 +6,7 @@ type: docs
 weight: 1140
 url: /net/groupdocs.comparison.result/filetype/py/
 ---
+
 ## FileType.PY field
 
 Python Programming Language format

@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.result/changeinfo/authors/
 ---
+
 ## ChangeInfo.Authors property
 
 List of Authors.

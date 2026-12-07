@@ -6,6 +6,7 @@ type: docs
 weight: 980
 url: /net/groupdocs.comparison.result/filetype/phtml/
 ---
+
 ## FileType.PHTML field
 
 Standard file extension for PHP 2 programs format

@@ -6,6 +6,7 @@ type: docs
 weight: 1100
 url: /net/groupdocs.comparison.result/filetype/ppt/
 ---
+
 ## FileType.PPT field
 
 Microsoft PowerPoint 97-2003 Presentation

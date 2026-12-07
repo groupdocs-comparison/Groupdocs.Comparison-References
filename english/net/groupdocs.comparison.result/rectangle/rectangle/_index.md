@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.result/rectangle/rectangle/
 ---
+
 ## Rectangle constructor
 
 Creates a new instance of Rectangle

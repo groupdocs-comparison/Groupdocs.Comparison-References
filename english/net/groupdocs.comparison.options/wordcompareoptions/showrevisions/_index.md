@@ -6,6 +6,7 @@ type: docs
 weight: 90
 url: /net/groupdocs.comparison.options/wordcompareoptions/showrevisions/
 ---
+
 ## WordCompareOptions.ShowRevisions property
 
 Gets or sets whether the result document keeps revision markup visible. If false, all revisions are accepted and the result appears as final text. This setting is meaningful only when [`DisplayMode`](../displaymode) is set to Highlight. The default value is true.

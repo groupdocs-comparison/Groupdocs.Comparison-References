@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/stylesettings/endstringseparator/
 ---
+
 ## StyleSettings.EndStringSeparator property
 
 Gets or sets the end separator string.

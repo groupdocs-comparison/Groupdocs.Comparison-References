@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.words.revision/revisioninfo/action/
 ---
+
 ## RevisionInfo.Action property
 
 Action (accept or reject). This field allows you to influence the display of the revision.

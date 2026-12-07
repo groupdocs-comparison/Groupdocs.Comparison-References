@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison/document/name/
 ---
+
 ## Document.Name property
 
 Document name.

@@ -3,9 +3,10 @@ title: SaveOptions
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Allows to specify additional options such as password when saving a document.
 type: docs
-weight: 440
+weight: 390
 url: /net/groupdocs.comparison.options/saveoptions/
 ---
+
 ## SaveOptions class
 
 Allows to specify additional options (such as password) when saving a document.

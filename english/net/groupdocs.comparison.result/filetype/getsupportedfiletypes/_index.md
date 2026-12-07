@@ -6,6 +6,7 @@ type: docs
 weight: 1580
 url: /net/groupdocs.comparison.result/filetype/getsupportedfiletypes/
 ---
+
 ## FileType.GetSupportedFileTypes method
 
 Get supported file types enumeration

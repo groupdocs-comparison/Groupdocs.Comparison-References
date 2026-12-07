@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.result/filetype/bash/
 ---
+
 ## FileType.BASH field
 
 Type of interpreter that processes shell commands

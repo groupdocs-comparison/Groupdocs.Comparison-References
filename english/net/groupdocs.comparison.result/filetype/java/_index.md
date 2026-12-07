@@ -6,6 +6,7 @@ type: docs
 weight: 570
 url: /net/groupdocs.comparison.result/filetype/java/
 ---
+
 ## FileType.JAVA field
 
 Java Programming Language format

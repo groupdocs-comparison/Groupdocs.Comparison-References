@@ -6,6 +6,7 @@ type: docs
 weight: 1420
 url: /net/groupdocs.comparison.result/filetype/vst/
 ---
+
 ## FileType.VST field
 
 Microsoft Visio 2003-2010 Template

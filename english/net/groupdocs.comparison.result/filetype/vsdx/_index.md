@@ -6,6 +6,7 @@ type: docs
 weight: 1400
 url: /net/groupdocs.comparison.result/filetype/vsdx/
 ---
+
 ## FileType.VSDX field
 
 Microsoft Visio Drawing

@@ -6,6 +6,7 @@ type: docs
 weight: 820
 url: /net/groupdocs.comparison.result/filetype/nqp/
 ---
+
 ## FileType.NQP field
 
 Intermediate language used to build the Rakudo Perl 6 compiler

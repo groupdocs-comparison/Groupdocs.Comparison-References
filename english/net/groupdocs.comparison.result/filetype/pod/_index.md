@@ -6,6 +6,7 @@ type: docs
 weight: 1040
 url: /net/groupdocs.comparison.result/filetype/pod/
 ---
+
 ## FileType.POD field
 
 Perl lightweight markup language format

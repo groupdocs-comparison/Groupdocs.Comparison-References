@@ -3,9 +3,10 @@ title: ShowInsertedContent
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Indicates whether to show inserted components in resultant document or not.
 type: docs
-weight: 250
+weight: 260
 url: /net/groupdocs.comparison.options/compareoptions/showinsertedcontent/
 ---
+
 ## CompareOptions.ShowInsertedContent property
 
 Indicates whether to show inserted components in resultant document or not.

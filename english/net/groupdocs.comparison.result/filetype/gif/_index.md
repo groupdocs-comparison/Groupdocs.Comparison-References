@@ -6,6 +6,7 @@ type: docs
 weight: 430
 url: /net/groupdocs.comparison.result/filetype/gif/
 ---
+
 ## FileType.GIF field
 
 Graphics Interchange Format

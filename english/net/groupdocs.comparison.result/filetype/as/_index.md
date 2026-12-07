@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.result/filetype/as/
 ---
+
 ## FileType.AS field
 
 ActionScript Programming Language format

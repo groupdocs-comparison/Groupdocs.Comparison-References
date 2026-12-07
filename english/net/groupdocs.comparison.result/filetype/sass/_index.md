@@ -6,6 +6,7 @@ type: docs
 weight: 1260
 url: /net/groupdocs.comparison.result/filetype/sass/
 ---
+
 ## FileType.SASS field
 
 Style sheet language format

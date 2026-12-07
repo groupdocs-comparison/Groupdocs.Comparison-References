@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison/comparer/comparer/
 ---
+
 ## Comparer(string) {#constructor_4}
 
 Initializes new instance of [`Comparer`](../../comparer) class with source file path.

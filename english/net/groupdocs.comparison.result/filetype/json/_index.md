@@ -6,6 +6,7 @@ type: docs
 weight: 630
 url: /net/groupdocs.comparison.result/filetype/json/
 ---
+
 ## FileType.JSON field
 
 Lightweight format for storing and transporting data

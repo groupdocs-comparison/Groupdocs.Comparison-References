@@ -6,6 +6,7 @@ type: docs
 weight: 810
 url: /net/groupdocs.comparison.result/filetype/msg/
 ---
+
 ## FileType.MSG field
 
 Microsoft Outlook E-mail Message

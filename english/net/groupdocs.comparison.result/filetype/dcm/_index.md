@@ -6,6 +6,7 @@ type: docs
 weight: 240
 url: /net/groupdocs.comparison.result/filetype/dcm/
 ---
+
 ## FileType.DCM field
 
 Digital Imaging and Communications in Medicine

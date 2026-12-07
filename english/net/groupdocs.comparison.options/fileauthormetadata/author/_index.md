@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/fileauthormetadata/author/
 ---
+
 ## FileAuthorMetadata.Author property
 
 Gets or sets the author.

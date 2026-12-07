@@ -6,6 +6,7 @@ type: docs
 weight: 590
 url: /net/groupdocs.comparison.result/filetype/js/
 ---
+
 ## FileType.JS field
 
 JavaScript Programming Language format

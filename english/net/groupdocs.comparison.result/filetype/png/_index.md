@@ -6,6 +6,7 @@ type: docs
 weight: 1030
 url: /net/groupdocs.comparison.result/filetype/png/
 ---
+
 ## FileType.PNG field
 
 Portable Network Graphics

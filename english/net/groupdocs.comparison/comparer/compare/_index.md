@@ -6,6 +6,7 @@ type: docs
 weight: 90
 url: /net/groupdocs.comparison/comparer/compare/
 ---
+
 ## Compare() {#compare}
 
 Compares documents without saving result with default options

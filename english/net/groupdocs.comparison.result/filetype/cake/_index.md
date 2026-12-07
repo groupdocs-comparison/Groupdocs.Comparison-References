@@ -6,6 +6,7 @@ type: docs
 weight: 110
 url: /net/groupdocs.comparison.result/filetype/cake/
 ---
+
 ## FileType.CAKE field
 
 CSharp cross-platform build automation system format

@@ -6,6 +6,7 @@ type: docs
 weight: 100
 url: /net/groupdocs.comparison/comparer/comparedirectory/
 ---
+
 ## Comparer.CompareDirectory method
 
 Compares directory and saves result to file path

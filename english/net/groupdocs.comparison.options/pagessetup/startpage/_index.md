@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/pagessetup/startpage/
 ---
+
 ## PagesSetup.StartPage property
 
 Gets or sets the 1-based start page number. When null, comparison starts from the first page.

@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.result/pageinfo/pagenumber/
 ---
+
 ## PageInfo.PageNumber property
 
 Page number

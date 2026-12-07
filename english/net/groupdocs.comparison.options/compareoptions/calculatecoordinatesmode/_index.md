@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/compareoptions/calculatecoordinatesmode/
 ---
+
 ## CompareOptions.CalculateCoordinatesMode property
 
 Specifies the coordinate calculation for changed components mode.

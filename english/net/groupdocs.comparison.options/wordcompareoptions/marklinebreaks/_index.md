@@ -6,6 +6,7 @@ type: docs
 weight: 70
 url: /net/groupdocs.comparison.options/wordcompareoptions/marklinebreaks/
 ---
+
 ## WordCompareOptions.MarkLineBreaks property
 
 Gets or sets whether paragraph (line) breaks that differ between documents are visually marked in the result.

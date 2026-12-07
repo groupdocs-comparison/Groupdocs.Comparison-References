@@ -6,6 +6,7 @@ type: docs
 weight: 1080
 url: /net/groupdocs.comparison.result/filetype/pps/
 ---
+
 ## FileType.PPS field
 
 Microsoft PowerPoint 97-2003 Slide Show

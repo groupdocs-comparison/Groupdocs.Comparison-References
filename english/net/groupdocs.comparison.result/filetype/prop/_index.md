@@ -6,6 +6,7 @@ type: docs
 weight: 1120
 url: /net/groupdocs.comparison.result/filetype/prop/
 ---
+
 ## FileType.PROP field
 
 Properties file format

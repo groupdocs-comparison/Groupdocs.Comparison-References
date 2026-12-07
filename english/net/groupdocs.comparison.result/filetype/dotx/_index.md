@@ -6,6 +6,7 @@ type: docs
 weight: 330
 url: /net/groupdocs.comparison.result/filetype/dotx/
 ---
+
 ## FileType.DOTX field
 
 Microsoft Word Template

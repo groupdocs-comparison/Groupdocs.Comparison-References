@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.result/changeinfo/columnheader/
 ---
+
 ## ChangeInfo.ColumnHeader property
 
 Column header text taken from the first row of the worksheet for the corresponding column. Populated for Cells comparer when the first row contains header values, null otherwise.

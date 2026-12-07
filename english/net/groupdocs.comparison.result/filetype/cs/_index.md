@@ -6,6 +6,7 @@ type: docs
 weight: 190
 url: /net/groupdocs.comparison.result/filetype/cs/
 ---
+
 ## FileType.CS field
 
 CSharp Programming Language format

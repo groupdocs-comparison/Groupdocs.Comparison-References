@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.result/filetype/bashrc/
 ---
+
 ## FileType.BASHRC field
 
 File determines the behavior of interactive shells

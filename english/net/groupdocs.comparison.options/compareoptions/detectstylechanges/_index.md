@@ -6,6 +6,7 @@ type: docs
 weight: 70
 url: /net/groupdocs.comparison.options/compareoptions/detectstylechanges/
 ---
+
 ## CompareOptions.DetectStyleChanges property
 
 Indicates whether to detect style changes or not.

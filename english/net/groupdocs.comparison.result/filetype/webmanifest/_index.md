@@ -6,6 +6,7 @@ type: docs
 weight: 1430
 url: /net/groupdocs.comparison.result/filetype/webmanifest/
 ---
+
 ## FileType.WEBMANIFEST field
 
 Manifest file includes information about the app

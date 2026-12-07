@@ -6,6 +6,7 @@ type: docs
 weight: 1450
 url: /net/groupdocs.comparison.result/filetype/xlsb/
 ---
+
 ## FileType.XLSB field
 
 Microsoft Excel Binary Worksheet

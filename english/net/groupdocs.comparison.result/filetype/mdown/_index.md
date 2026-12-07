@@ -6,6 +6,7 @@ type: docs
 weight: 700
 url: /net/groupdocs.comparison.result/filetype/mdown/
 ---
+
 ## FileType.MDOWN field
 
 Markdown Language format

@@ -6,6 +6,7 @@ type: docs
 weight: 80
 url: /net/groupdocs.comparison/comparer/applychanges/
 ---
+
 ## ApplyChanges(string, ApplyChangeOptions) {#applychanges_2}
 
 Accepts or rejects changes and applies them to resultant document.

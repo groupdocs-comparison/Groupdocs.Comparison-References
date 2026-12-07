@@ -3,9 +3,10 @@ title: IgnoreChangeSettings
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Gets or sets settings to ignore changes based on similarity.
 type: docs
-weight: 140
+weight: 150
 url: /net/groupdocs.comparison.options/compareoptions/ignorechangesettings/
 ---
+
 ## CompareOptions.IgnoreChangeSettings property
 
 Gets or sets settings to ignore changes based on similarity.

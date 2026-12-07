@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.options/loadoptions/password/
 ---
+
 ## LoadOptions.Password property
 
 Password of document.

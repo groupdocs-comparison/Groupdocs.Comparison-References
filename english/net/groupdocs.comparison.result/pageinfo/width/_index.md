@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.result/pageinfo/width/
 ---
+
 ## PageInfo.Width property
 
 Page width

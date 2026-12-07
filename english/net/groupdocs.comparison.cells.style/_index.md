@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.cells.style/
 ---
+
 The namespace provides classes for working with component styles in Cells format file.
 
 ## Enumeration

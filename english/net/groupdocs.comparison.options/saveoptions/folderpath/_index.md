@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.options/saveoptions/folderpath/
 ---
+
 ## SaveOptions.FolderPath property
 
 Gets or sets the folder path for saving result images(For Imaging Comparison only).

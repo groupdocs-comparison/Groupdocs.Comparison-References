@@ -6,6 +6,7 @@ type: docs
 weight: 900
 url: /net/groupdocs.comparison.result/filetype/ott/
 ---
+
 ## FileType.OTT field
 
 OpenDocument Text Template

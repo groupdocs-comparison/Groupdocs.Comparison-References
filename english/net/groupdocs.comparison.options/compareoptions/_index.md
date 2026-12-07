@@ -3,9 +3,10 @@ title: CompareOptions
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Allows to set different compare options.
 type: docs
-weight: 220
+weight: 190
 url: /net/groupdocs.comparison.options/compareoptions/
 ---
+
 ## CompareOptions class
 
 Allows to set different compare options.
@@ -36,6 +37,7 @@ public class CompareOptions
 | [FolderComparisonExtension](../../groupdocs.comparison.options/compareoptions/foldercomparisonextension) { get; set; } | Gets or sets the format of the resulting folder comparison file. |
 | [GenerateSummaryPage](../../groupdocs.comparison.options/compareoptions/generatesummarypage) { get; set; } | Indicates whether to add summary page with detected changes statistics to resultant document or not. |
 | [HeaderFootersComparison](../../groupdocs.comparison.options/compareoptions/headerfooterscomparison) { get; set; } | Control to turn on comparison of header/footer contents. |
+| [IgnoreCase](../../groupdocs.comparison.options/compareoptions/ignorecase) { get; set; } | Indicates whether to ignore character case when comparing text. |
 | [IgnoreChangeSettings](../../groupdocs.comparison.options/compareoptions/ignorechangesettings) { get; set; } | Gets or sets settings to ignore changes based on similarity. |
 | [InsertedItemStyle](../../groupdocs.comparison.options/compareoptions/inserteditemstyle) { get; set; } | Describes style for inserted components. |
 | [MarkChangedContent](../../groupdocs.comparison.options/compareoptions/markchangedcontent) { get; set; } | Indicates whether to use frames for shapes in Word Processing and for rectangles in Image documents. |

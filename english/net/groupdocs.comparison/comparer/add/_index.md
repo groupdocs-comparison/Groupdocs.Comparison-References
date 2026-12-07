@@ -6,6 +6,7 @@ type: docs
 weight: 70
 url: /net/groupdocs.comparison/comparer/add/
 ---
+
 ## Add(string) {#add_2}
 
 Adds file to comparison.

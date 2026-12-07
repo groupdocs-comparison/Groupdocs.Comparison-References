@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.result/stylechangeinfo/equals/
 ---
+
 ## Equals(object) {#equals_1}
 
 Equivalence check with object.

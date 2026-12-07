@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.options/loadoptions/loadtext/
 ---
+
 ## LoadOptions.LoadText property
 
 Indicates that the strings passed are comparison text, not file paths (For Text Comparison only).

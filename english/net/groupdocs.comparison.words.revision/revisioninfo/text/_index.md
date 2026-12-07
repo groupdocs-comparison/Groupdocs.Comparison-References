@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.words.revision/revisioninfo/text/
 ---
+
 ## RevisionInfo.Text property
 
 The text that is in revision.

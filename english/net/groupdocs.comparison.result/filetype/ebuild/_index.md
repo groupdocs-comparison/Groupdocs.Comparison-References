@@ -6,6 +6,7 @@ type: docs
 weight: 370
 url: /net/groupdocs.comparison.result/filetype/ebuild/
 ---
+
 ## FileType.EBUILD field
 
 Specialized bash script which automates compilation and installation procedures for software packages

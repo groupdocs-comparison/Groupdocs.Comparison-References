@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/originalsize/height/
 ---
+
 ## OriginalSize.Height property
 
 Height of original document

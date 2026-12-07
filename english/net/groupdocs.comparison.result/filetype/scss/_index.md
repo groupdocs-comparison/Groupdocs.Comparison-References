@@ -6,6 +6,7 @@ type: docs
 weight: 1300
 url: /net/groupdocs.comparison.result/filetype/scss/
 ---
+
 ## FileType.SCSS field
 
 Style sheet language format

@@ -6,6 +6,7 @@ type: docs
 weight: 640
 url: /net/groupdocs.comparison.result/filetype/less/
 ---
+
 ## FileType.LESS field
 
 Dynamic preprocessor style sheet language format

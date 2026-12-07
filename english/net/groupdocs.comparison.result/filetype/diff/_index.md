@@ -6,6 +6,7 @@ type: docs
 weight: 250
 url: /net/groupdocs.comparison.result/filetype/diff/
 ---
+
 ## FileType.DIFF field
 
 Data comparison tool format

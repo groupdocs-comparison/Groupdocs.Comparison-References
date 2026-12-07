@@ -6,6 +6,7 @@ type: docs
 weight: 480
 url: /net/groupdocs.comparison.result/filetype/gypi/
 ---
+
 ## FileType.GYPI field
 
 Build automation tool format

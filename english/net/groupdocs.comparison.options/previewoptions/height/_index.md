@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/previewoptions/height/
 ---
+
 ## PreviewOptions.Height property
 
 Preview height.

@@ -6,6 +6,7 @@ type: docs
 weight: 420
 url: /net/groupdocs.comparison.result/filetype/gemspec/
 ---
+
 ## FileType.GEMSPEC field
 
 Developer file that specifies the attributes of a RubyGems

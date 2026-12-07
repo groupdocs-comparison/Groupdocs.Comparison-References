@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison.options/loadoptions/skipexternalresources/
 ---
+
 ## LoadOptions.SkipExternalResources property
 
 Disables loading of all external resources (e.g. images referenced by a remote URL) except [`WhitelistedResources`](../whitelistedresources).

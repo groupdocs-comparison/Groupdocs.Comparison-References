@@ -6,6 +6,7 @@ type: docs
 weight: 1200
 url: /net/groupdocs.comparison.result/filetype/rej/
 ---
+
 ## FileType.REJ field
 
 Rejected files format

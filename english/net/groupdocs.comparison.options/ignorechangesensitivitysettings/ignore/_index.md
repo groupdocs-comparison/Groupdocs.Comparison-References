@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/ignorechangesensitivitysettings/ignore/
 ---
+
 ## IgnoreChangeSensitivitySettings.Ignore property
 
 Set ignore option to true or false.

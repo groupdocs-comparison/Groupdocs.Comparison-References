@@ -6,6 +6,7 @@ type: docs
 weight: 1290
 url: /net/groupdocs.comparison.result/filetype/scala/
 ---
+
 ## FileType.SCALA field
 
 Scala Programming Language format

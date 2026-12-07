@@ -6,6 +6,7 @@ type: docs
 weight: 1320
 url: /net/groupdocs.comparison.result/filetype/sql/
 ---
+
 ## FileType.SQL field
 
 Structured Query Language format

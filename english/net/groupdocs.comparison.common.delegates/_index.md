@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.common.delegates/
 ---
+
 The namespace provides classes for creating and releasing streams used by [`PreviewOptions`](groupdocs.comparison.options/previewoptions).
 
 ## Classes

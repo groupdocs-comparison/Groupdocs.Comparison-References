@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.logging/consolelogger/trace/
 ---
+
 ## ConsoleLogger.Trace method
 
 Logs the process of comparison.

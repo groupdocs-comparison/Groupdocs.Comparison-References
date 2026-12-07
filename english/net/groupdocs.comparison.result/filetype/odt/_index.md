@@ -6,6 +6,7 @@ type: docs
 weight: 870
 url: /net/groupdocs.comparison.result/filetype/odt/
 ---
+
 ## FileType.ODT field
 
 OpenDocument Text

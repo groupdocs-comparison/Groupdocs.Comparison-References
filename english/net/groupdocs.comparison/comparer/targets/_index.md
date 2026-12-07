@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison/comparer/targets/
 ---
+
 ## Comparer.Targets property
 
 List of target files to compare with source file.

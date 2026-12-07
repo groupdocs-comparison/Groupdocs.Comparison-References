@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison.result/stylechangeinfo/gethashcode/
 ---
+
 ## StyleChangeInfo.GetHashCode method
 
 Generates a hash code for the current StyleChangeInfo instance.

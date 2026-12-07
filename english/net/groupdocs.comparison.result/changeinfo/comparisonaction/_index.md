@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison.result/changeinfo/comparisonaction/
 ---
+
 ## ChangeInfo.ComparisonAction property
 
 Action (accept or reject). This field tells comparison what to do with this change.

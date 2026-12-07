@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/diagrammastersetting/masterpath/
 ---
+
 ## DiagramMasterSetting.MasterPath property
 
 Path for Master. Set this value or use default Comparison Master. MasterPath is needed to create a document result from a set of default shapes.

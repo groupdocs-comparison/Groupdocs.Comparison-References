@@ -6,6 +6,7 @@ type: docs
 weight: 180
 url: /net/groupdocs.comparison.result/filetype/cpy/
 ---
+
 ## FileType.CPY field
 
 Controller Python Script format

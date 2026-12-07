@@ -6,6 +6,7 @@ type: docs
 weight: 740
 url: /net/groupdocs.comparison.result/filetype/mhtml/
 ---
+
 ## FileType.MHTML field
 
 Mime HTML

@@ -3,9 +3,10 @@ title: ApplyRevisionOptions
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Allows you to update the state of revisions before they are applied to the final document.
 type: docs
-weight: 560
+weight: 60
 url: /net/groupdocs.comparison.words.revision/applyrevisionoptions/
 ---
+
 ## ApplyRevisionOptions class
 
 Allows you to update the state of revisions before they are applied to the final document.

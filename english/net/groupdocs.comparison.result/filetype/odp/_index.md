@@ -6,6 +6,7 @@ type: docs
 weight: 850
 url: /net/groupdocs.comparison.result/filetype/odp/
 ---
+
 ## FileType.ODP field
 
 OpenDocument Presentation

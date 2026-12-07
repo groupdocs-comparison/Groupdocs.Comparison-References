@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.result/ocrchangeinfo/ocrchangeinfo/
 ---
+
 ## OcrChangeInfo constructor
 
 The default constructor.

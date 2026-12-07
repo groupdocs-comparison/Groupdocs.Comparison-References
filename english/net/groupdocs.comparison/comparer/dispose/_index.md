@@ -6,6 +6,7 @@ type: docs
 weight: 110
 url: /net/groupdocs.comparison/comparer/dispose/
 ---
+
 ## Comparer.Dispose method
 
 Releases resources.

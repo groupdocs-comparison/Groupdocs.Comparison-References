@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/ocroptions/displaymode/
 ---
+
 ## OcrOptions.DisplayMode property
 
 Gets or sets how the comparison result is laid out.

@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/ocroptions/disableresourcedownloads/
 ---
+
 ## OcrOptions.DisableResourceDownloads property
 
 Gets or sets a value indicating whether to prevent downloading recognition models.

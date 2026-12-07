@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.interfaces/idocumentinfo/size/
 ---
+
 ## IDocumentInfo.Size property
 
 File size.

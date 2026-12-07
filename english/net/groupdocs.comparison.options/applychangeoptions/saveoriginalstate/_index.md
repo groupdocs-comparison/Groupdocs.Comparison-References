@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/applychangeoptions/saveoriginalstate/
 ---
+
 ## ApplyChangeOptions.SaveOriginalState property
 
 After applying the changes, keep the original state of the compared result.

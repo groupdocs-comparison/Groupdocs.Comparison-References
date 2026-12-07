@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.result/stylechangeinfo/oldvalue/
 ---
+
 ## StyleChangeInfo.OldValue property
 
 Gets or Sets the old value of property.

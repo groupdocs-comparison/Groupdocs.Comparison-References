@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.localization/supportedlocales/islocalesupported/
 ---
+
 ## IsLocaleSupported(string) {#islocalesupported_1}
 
 Determines whether the locale is supported.

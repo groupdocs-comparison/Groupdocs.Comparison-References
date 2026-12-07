@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/diagrammastersetting/usesourcemaster/
 ---
+
 ## DiagramMasterSetting.UseSourceMaster property
 
 Set true for use master with source document or use false value for use Master with Path .

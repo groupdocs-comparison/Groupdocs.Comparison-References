@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.options/getchangeoptions/getchangeoptions/
 ---
+
 ## GetChangeOptions constructor
 
 The default constructor.

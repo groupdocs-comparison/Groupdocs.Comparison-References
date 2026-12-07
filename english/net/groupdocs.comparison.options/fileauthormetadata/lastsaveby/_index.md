@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.options/fileauthormetadata/lastsaveby/
 ---
+
 ## FileAuthorMetadata.LastSaveBy property
 
 Gets or sets the last save by.

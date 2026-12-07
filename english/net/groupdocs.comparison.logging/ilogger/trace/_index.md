@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.logging/ilogger/trace/
 ---
+
 ## ILogger.Trace method
 
 Trace message.

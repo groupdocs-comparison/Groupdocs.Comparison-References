@@ -6,6 +6,7 @@ type: docs
 weight: 130
 url: /net/groupdocs.comparison.result/filetype/cfg/
 ---
+
 ## FileType.CFG field
 
 Configuration file used for storing settings

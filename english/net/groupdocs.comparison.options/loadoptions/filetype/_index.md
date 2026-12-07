@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/loadoptions/filetype/
 ---
+
 ## LoadOptions.FileType property
 
 Manually set the file type for comparison to override automatic file type detection.

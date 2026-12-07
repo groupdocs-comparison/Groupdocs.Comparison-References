@@ -6,6 +6,7 @@ type: docs
 weight: 80
 url: /net/groupdocs.comparison.result/filetype/bowerrc/
 ---
+
 ## FileType.BOWERRC field
 
 Configuration file for package control on the server-side

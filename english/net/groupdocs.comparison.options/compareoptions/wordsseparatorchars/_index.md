@@ -3,9 +3,10 @@ title: WordsSeparatorChars
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Gets or sets an array of delimiters to split text into words.
 type: docs
-weight: 290
+weight: 300
 url: /net/groupdocs.comparison.options/compareoptions/wordsseparatorchars/
 ---
+
 ## CompareOptions.WordsSeparatorChars property
 
 Gets or sets an array of delimiters to split text into words.

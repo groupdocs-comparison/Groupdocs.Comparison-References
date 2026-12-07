@@ -3,9 +3,10 @@ title: ChangeInfo
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Represents information about change.
 type: docs
-weight: 490
+weight: 110
 url: /net/groupdocs.comparison.result/changeinfo/
 ---
+
 ## ChangeInfo class
 
 Represents information about change.

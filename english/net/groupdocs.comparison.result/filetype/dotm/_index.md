@@ -6,6 +6,7 @@ type: docs
 weight: 320
 url: /net/groupdocs.comparison.result/filetype/dotm/
 ---
+
 ## FileType.DOTM field
 
 Microsoft Word Macro-Enabled Template

@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.options/loadoptions/loadoptions/
 ---
+
 ## LoadOptions constructor
 
 The default constructor.

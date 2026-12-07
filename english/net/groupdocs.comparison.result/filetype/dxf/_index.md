@@ -6,6 +6,7 @@ type: docs
 weight: 360
 url: /net/groupdocs.comparison.result/filetype/dxf/
 ---
+
 ## FileType.DXF field
 
 AutoCAD Drawing Interchange

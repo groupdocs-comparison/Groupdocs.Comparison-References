@@ -6,6 +6,7 @@ type: docs
 weight: 1570
 url: /net/groupdocs.comparison.result/filetype/tostring/
 ---
+
 ## FileType.ToString method
 
 ToString

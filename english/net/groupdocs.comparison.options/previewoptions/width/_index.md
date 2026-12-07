@@ -6,6 +6,7 @@ type: docs
 weight: 80
 url: /net/groupdocs.comparison.options/previewoptions/width/
 ---
+
 ## PreviewOptions.Width property
 
 Preview width.

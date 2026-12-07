@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/wordcompareoptions/comparedocumentproperty/
 ---
+
 ## WordCompareOptions.CompareDocumentProperty property
 
 Gets or sets whether built-in and custom document properties are compared and differences included in the result (e.g. on the properties summary page).

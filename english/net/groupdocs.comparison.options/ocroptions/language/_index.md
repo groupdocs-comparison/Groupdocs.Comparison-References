@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.options/ocroptions/language/
 ---
+
 ## OcrOptions.Language property
 
 Gets or sets the language of the text to recognize.

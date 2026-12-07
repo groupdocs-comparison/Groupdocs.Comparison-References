@@ -3,9 +3,10 @@ title: OriginalSize
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Represents original page size. Used only for comparing image with different formats.
 type: docs
-weight: 350
+weight: 340
 url: /net/groupdocs.comparison.options/originalsize/
 ---
+
 ## OriginalSize class
 
 Represents original page size. Used only for comparing image with different formats.

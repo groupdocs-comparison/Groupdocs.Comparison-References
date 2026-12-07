@@ -6,6 +6,7 @@ type: docs
 weight: 1390
 url: /net/groupdocs.comparison.result/filetype/vsd/
 ---
+
 ## FileType.VSD field
 
 Microsoft Visio 2003-2010 Drawing

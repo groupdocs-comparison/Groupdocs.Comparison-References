@@ -3,9 +3,10 @@ title: IgnoreChangeSensitivitySettings
 second_title: GroupDocs.Comparison for .NET API Reference
 description: The option allows to ignore changes by similarity percentage.
 type: docs
-weight: 280
+weight: 290
 url: /net/groupdocs.comparison.options/ignorechangesensitivitysettings/
 ---
+
 ## IgnoreChangeSensitivitySettings class
 
 The option allows to ignore changes by similarity percentage.

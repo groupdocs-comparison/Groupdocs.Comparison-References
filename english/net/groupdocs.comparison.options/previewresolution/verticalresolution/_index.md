@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/previewresolution/verticalresolution/
 ---
+
 ## PreviewResolution.VerticalResolution property
 
 Vertical resolution in DPI (dots per inch).

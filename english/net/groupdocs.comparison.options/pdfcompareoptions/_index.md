@@ -3,9 +3,10 @@ title: PdfCompareOptions
 second_title: GroupDocs.Comparison for .NET API Reference
 description: PDF document specific compare options. Inherits common options from CompareOptions./compareoptions.
 type: docs
-weight: 390
+weight: 360
 url: /net/groupdocs.comparison.options/pdfcompareoptions/
 ---
+
 ## PdfCompareOptions class
 
 PDF document specific compare options. Inherits common options from [`CompareOptions`](../compareoptions).
@@ -39,6 +40,7 @@ public class PdfCompareOptions : CompareOptions
 | [FolderComparisonExtension](../../groupdocs.comparison.options/compareoptions/foldercomparisonextension) { get; set; } | Gets or sets the format of the resulting folder comparison file. |
 | [GenerateSummaryPage](../../groupdocs.comparison.options/compareoptions/generatesummarypage) { get; set; } | Indicates whether to add summary page with detected changes statistics to resultant document or not. |
 | [HeaderFootersComparison](../../groupdocs.comparison.options/compareoptions/headerfooterscomparison) { get; set; } | Control to turn on comparison of header/footer contents. |
+| [IgnoreCase](../../groupdocs.comparison.options/compareoptions/ignorecase) { get; set; } | Indicates whether to ignore character case when comparing text. |
 | [IgnoreChangeSettings](../../groupdocs.comparison.options/compareoptions/ignorechangesettings) { get; set; } | Gets or sets settings to ignore changes based on similarity. |
 | [ImagesInheritanceMode](../../groupdocs.comparison.options/pdfcompareoptions/imagesinheritancemode) { get; set; } | Specifies the source of images inheritance when image comparison is disabled. |
 | [InsertedItemStyle](../../groupdocs.comparison.options/compareoptions/inserteditemstyle) { get; set; } | Describes style for inserted components. |

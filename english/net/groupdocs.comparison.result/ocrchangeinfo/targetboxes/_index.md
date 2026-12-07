@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.result/ocrchangeinfo/targetboxes/
 ---
+
 ## OcrChangeInfo.TargetBoxes property
 
 Coordinates of the added text on the target image, one rectangle per line of text.

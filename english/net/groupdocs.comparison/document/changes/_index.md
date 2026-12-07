@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison/document/changes/
 ---
+
 ## Document.Changes property
 
 List of changes. Contains extensive description about change type, position, content etc.

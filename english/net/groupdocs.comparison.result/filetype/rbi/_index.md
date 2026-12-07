@@ -6,6 +6,7 @@ type: docs
 weight: 1190
 url: /net/groupdocs.comparison.result/filetype/rbi/
 ---
+
 ## FileType.RBI field
 
 Ruby Interface file format

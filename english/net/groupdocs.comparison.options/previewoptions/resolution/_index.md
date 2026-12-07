@@ -6,6 +6,7 @@ type: docs
 weight: 70
 url: /net/groupdocs.comparison.options/previewoptions/resolution/
 ---
+
 ## PreviewOptions.Resolution property
 
 Resolution settings for preview generation.

@@ -6,6 +6,7 @@ type: docs
 weight: 70
 url: /net/groupdocs.comparison/document/generatepreview/
 ---
+
 ## Document.GeneratePreview method
 
 Generates document pages preview.

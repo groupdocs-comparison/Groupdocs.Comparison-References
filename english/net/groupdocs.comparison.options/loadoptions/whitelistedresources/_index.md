@@ -6,6 +6,7 @@ type: docs
 weight: 70
 url: /net/groupdocs.comparison.options/loadoptions/whitelistedresources/
 ---
+
 ## LoadOptions.WhitelistedResources property
 
 The list of URL fragments corresponding to external resources that should be loaded when [`SkipExternalResources`](../skipexternalresources) is set to `true`.

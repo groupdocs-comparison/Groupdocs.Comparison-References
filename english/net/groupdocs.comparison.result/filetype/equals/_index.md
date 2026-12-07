@@ -6,6 +6,7 @@ type: docs
 weight: 1550
 url: /net/groupdocs.comparison.result/filetype/equals/
 ---
+
 ## Equals(FileType) {#equals}
 
 File type equivalence check

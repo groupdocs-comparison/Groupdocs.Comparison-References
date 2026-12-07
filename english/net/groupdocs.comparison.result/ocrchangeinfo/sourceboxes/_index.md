@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.result/ocrchangeinfo/sourceboxes/
 ---
+
 ## OcrChangeInfo.SourceBoxes property
 
 Coordinates of the removed text on the source image, one rectangle per line of text.

@@ -3,9 +3,10 @@ title: License
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Provides methods to license the component.
 type: docs
-weight: 140
+weight: 40
 url: /net/groupdocs.comparison/license/
 ---
+
 ## License class
 
 Provides methods to license the component.

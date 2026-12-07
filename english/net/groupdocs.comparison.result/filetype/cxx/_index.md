@@ -6,6 +6,7 @@ type: docs
 weight: 230
 url: /net/groupdocs.comparison.result/filetype/cxx/
 ---
+
 ## FileType.CXX field
 
 C-Based Programming Language format

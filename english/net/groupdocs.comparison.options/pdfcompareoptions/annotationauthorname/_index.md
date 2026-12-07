@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/pdfcompareoptions/annotationauthorname/
 ---
+
 ## PdfCompareOptions.AnnotationAuthorName property
 
 Gets or sets the author name used for annotations when [`DisplayMode`](../displaymode) is set to Interleaved.

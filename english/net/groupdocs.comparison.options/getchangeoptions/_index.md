@@ -3,9 +3,10 @@ title: GetChangeOptions
 second_title: GroupDocs.Comparison for .NET API Reference
 description: The option allows to filter changes by type.
 type: docs
-weight: 270
+weight: 280
 url: /net/groupdocs.comparison.options/getchangeoptions/
 ---
+
 ## GetChangeOptions class
 
 The option allows to filter changes by type.

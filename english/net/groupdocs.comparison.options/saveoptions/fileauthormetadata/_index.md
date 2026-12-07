@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/saveoptions/fileauthormetadata/
 ---
+
 ## SaveOptions.FileAuthorMetadata property
 
 Used when MetadataType is set to FileAuthor.

@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/saveoptions/clonemetadatatype/
 ---
+
 ## SaveOptions.CloneMetadataType property
 
 Gets or sets a value indicating whether to clone metadata to target document or not.

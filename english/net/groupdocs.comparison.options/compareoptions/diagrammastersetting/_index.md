@@ -6,6 +6,7 @@ type: docs
 weight: 80
 url: /net/groupdocs.comparison.options/compareoptions/diagrammastersetting/
 ---
+
 ## CompareOptions.DiagramMasterSetting property
 
 Gets or sets the path value for master or use compare without path of master. This option only for Diagram.

@@ -3,9 +3,10 @@ title: ILogger
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Logger interface.
 type: docs
-weight: 170
+weight: 470
 url: /net/groupdocs.comparison.logging/ilogger/
 ---
+
 ## ILogger interface
 
 Logger interface.

@@ -6,6 +6,7 @@ type: docs
 weight: 70
 url: /net/groupdocs.comparison.logging/
 ---
+
 The namespace provides classes for working with integrated or your own logger.
 
 ## Classes

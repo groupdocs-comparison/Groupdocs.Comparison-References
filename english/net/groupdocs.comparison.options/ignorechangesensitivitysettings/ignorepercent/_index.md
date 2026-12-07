@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/ignorechangesensitivitysettings/ignorepercent/
 ---
+
 ## IgnoreChangeSensitivitySettings.IgnorePercent property
 
 Gets or sets a sensitivity for ignoring changes. Ignores the change if the similarity is less than the specified value.

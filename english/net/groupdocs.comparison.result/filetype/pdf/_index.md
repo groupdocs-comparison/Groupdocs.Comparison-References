@@ -6,6 +6,7 @@ type: docs
 weight: 940
 url: /net/groupdocs.comparison.result/filetype/pdf/
 ---
+
 ## FileType.PDF field
 
 Adobe Portable Document format

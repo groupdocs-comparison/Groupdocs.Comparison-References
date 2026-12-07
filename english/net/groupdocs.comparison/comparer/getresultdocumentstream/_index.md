@@ -6,6 +6,7 @@ type: docs
 weight: 130
 url: /net/groupdocs.comparison/comparer/getresultdocumentstream/
 ---
+
 ## Comparer.GetResultDocumentStream method
 
 Gets the stream of result document, returns null if stream does not exist

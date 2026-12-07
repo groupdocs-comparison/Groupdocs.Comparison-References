@@ -6,6 +6,7 @@ type: docs
 weight: 1490
 url: /net/groupdocs.comparison.result/filetype/xltm/
 ---
+
 ## FileType.XLTM field
 
 Microsoft Excel macro-enabled template

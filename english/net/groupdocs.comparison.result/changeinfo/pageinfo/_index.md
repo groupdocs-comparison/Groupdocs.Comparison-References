@@ -6,6 +6,7 @@ type: docs
 weight: 90
 url: /net/groupdocs.comparison.result/changeinfo/pageinfo/
 ---
+
 ## ChangeInfo.PageInfo property
 
 Page where current change is placed.

@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.result/ocrchangeinfo/confidence/
 ---
+
 ## OcrChangeInfo.Confidence property
 
 Confidence of the text recognition for this change.

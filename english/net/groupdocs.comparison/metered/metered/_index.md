@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison/metered/metered/
 ---
+
 ## Metered constructor
 
 Initializes a new instance of the [`Metered`](../../metered) class.

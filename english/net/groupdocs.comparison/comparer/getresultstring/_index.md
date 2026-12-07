@@ -6,6 +6,7 @@ type: docs
 weight: 140
 url: /net/groupdocs.comparison/comparer/getresultstring/
 ---
+
 ## Comparer.GetResultString method
 
 Get result string after comparison (For Text Comparison only).

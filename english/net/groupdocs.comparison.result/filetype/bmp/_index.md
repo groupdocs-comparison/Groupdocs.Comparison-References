@@ -6,6 +6,7 @@ type: docs
 weight: 70
 url: /net/groupdocs.comparison.result/filetype/bmp/
 ---
+
 ## FileType.BMP field
 
 Bitmap Picture

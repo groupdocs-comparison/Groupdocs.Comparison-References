@@ -6,6 +6,7 @@ type: docs
 weight: 1050
 url: /net/groupdocs.comparison.result/filetype/podspec/
 ---
+
 ## FileType.PODSPEC field
 
 Ruby build settings format

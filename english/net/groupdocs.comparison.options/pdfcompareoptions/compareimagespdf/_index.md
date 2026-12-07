@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/pdfcompareoptions/compareimagespdf/
 ---
+
 ## PdfCompareOptions.CompareImagesPdf property
 
 Gets or sets a value indicating whether to compare images in PDF documents.

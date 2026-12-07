@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.options/ocroptions/enabled/
 ---
+
 ## OcrOptions.Enabled property
 
 Gets or sets a value indicating whether to compare the recognized text.

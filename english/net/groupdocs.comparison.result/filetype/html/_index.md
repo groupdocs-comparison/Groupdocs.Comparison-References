@@ -6,6 +6,7 @@ type: docs
 weight: 540
 url: /net/groupdocs.comparison.result/filetype/html/
 ---
+
 ## FileType.HTML field
 
 HyperText Markup Language

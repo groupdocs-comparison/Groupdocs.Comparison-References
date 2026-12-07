@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/getchangeoptions/filter/
 ---
+
 ## GetChangeOptions.Filter property
 
 Type of changes.

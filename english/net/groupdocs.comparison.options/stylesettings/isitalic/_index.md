@@ -6,6 +6,7 @@ type: docs
 weight: 70
 url: /net/groupdocs.comparison.options/stylesettings/isitalic/
 ---
+
 ## StyleSettings.IsItalic property
 
 Gets or sets a value indicating whether this is italic.

@@ -6,6 +6,7 @@ type: docs
 weight: 510
 url: /net/groupdocs.comparison.result/filetype/har/
 ---
+
 ## FileType.HAR field
 
 The HTTP Archive format

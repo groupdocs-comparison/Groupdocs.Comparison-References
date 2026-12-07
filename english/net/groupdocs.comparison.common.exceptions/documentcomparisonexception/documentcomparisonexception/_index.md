@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.common.exceptions/documentcomparisonexception/documentcomparisonexception/
 ---
+
 ## DocumentComparisonException constructor
 
 Initializes a new instance of [`DocumentComparisonException`](../../documentcomparisonexception) class.

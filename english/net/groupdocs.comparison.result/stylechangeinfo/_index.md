@@ -3,9 +3,10 @@ title: StyleChangeInfo
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Represents information about style change.
 type: docs
-weight: 550
+weight: 170
 url: /net/groupdocs.comparison.result/stylechangeinfo/
 ---
+
 ## StyleChangeInfo class
 
 Represents information about style change.

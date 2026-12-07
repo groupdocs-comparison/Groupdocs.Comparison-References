@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison/document/password/
 ---
+
 ## Document.Password property
 
 Document password.

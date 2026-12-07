@@ -6,6 +6,7 @@ type: docs
 weight: 800
 url: /net/groupdocs.comparison.result/filetype/mobi/
 ---
+
 ## FileType.MOBI field
 
 Mobipocket e-book format

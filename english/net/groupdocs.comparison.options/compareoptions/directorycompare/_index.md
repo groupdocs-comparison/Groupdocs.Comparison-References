@@ -6,6 +6,7 @@ type: docs
 weight: 90
 url: /net/groupdocs.comparison.options/compareoptions/directorycompare/
 ---
+
 ## CompareOptions.DirectoryCompare property
 
 Control to turn on comparison of folders.

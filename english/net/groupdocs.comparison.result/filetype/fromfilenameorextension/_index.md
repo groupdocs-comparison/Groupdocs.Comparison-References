@@ -6,6 +6,7 @@ type: docs
 weight: 1520
 url: /net/groupdocs.comparison.result/filetype/fromfilenameorextension/
 ---
+
 ## FileType.FromFileNameOrExtension method
 
 Return FileType based on file name or extension

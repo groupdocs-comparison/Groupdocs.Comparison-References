@@ -6,6 +6,7 @@ type: docs
 weight: 550
 url: /net/groupdocs.comparison.result/filetype/hxx/
 ---
+
 ## FileType.HXX field
 
 Header Files that are written in the C++ programming language

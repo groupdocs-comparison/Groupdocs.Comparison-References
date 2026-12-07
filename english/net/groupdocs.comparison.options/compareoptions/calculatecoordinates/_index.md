@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/compareoptions/calculatecoordinates/
 ---
+
 ## CompareOptions.CalculateCoordinates property
 
 Indicates whether to calculate coordinates for changed components.

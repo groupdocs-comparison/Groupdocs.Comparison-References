@@ -6,6 +6,7 @@ type: docs
 weight: 650
 url: /net/groupdocs.comparison.result/filetype/log/
 ---
+
 ## FileType.LOG field
 
 Logging keeps a registry of events, processes, messages and communication

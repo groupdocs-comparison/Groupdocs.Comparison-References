@@ -6,6 +6,7 @@ type: docs
 weight: 1310
 url: /net/groupdocs.comparison.result/filetype/sh/
 ---
+
 ## FileType.SH field
 
 Script programmed for bash format

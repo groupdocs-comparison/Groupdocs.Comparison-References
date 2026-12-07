@@ -6,6 +6,7 @@ type: docs
 weight: 580
 url: /net/groupdocs.comparison.result/filetype/jpeg/
 ---
+
 ## FileType.JPEG field
 
 Joint Photographic Experts Group

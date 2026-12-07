@@ -6,6 +6,7 @@ type: docs
 weight: 1230
 url: /net/groupdocs.comparison.result/filetype/rst/
 ---
+
 ## FileType.RST field
 
 Lightweight markup language

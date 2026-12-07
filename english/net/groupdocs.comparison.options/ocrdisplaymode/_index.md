@@ -3,9 +3,10 @@ title: OcrDisplayMode
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Controls how the result of comparing recognized text is laid out.
 type: docs
-weight: 320
+weight: 310
 url: /net/groupdocs.comparison.options/ocrdisplaymode/
 ---
+
 ## OcrDisplayMode enumeration
 
 Controls how the result of comparing recognized text is laid out.

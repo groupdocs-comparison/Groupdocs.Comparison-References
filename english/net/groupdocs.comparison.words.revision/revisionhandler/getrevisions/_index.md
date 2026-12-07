@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.words.revision/revisionhandler/getrevisions/
 ---
+
 ## RevisionHandler.GetRevisions method
 
 Gets list of all revisions.

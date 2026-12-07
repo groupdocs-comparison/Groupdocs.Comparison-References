@@ -3,9 +3,10 @@ title: UnsupportedFileFormatException
 second_title: GroupDocs.Comparison for .NET API Reference
 description: The exception that is thrown when file of this format doesnt support comparison.
 type: docs
-weight: 90
+weight: 550
 url: /net/groupdocs.comparison.common.exceptions/unsupportedfileformatexception/
 ---
+
 ## UnsupportedFileFormatException class
 
 The exception that is thrown when file of this format doesn't support comparison.

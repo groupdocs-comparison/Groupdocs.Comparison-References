@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison.options/previewoptions/releasepagestream/
 ---
+
 ## PreviewOptions.ReleasePageStream property
 
 Delegate which defines method to remove output page preview stream.

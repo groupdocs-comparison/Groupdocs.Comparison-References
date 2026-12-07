@@ -6,6 +6,7 @@ type: docs
 weight: 1470
 url: /net/groupdocs.comparison.result/filetype/xlsx/
 ---
+
 ## FileType.XLSX field
 
 Microsoft Excel Worksheet

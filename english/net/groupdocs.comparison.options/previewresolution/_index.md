@@ -3,9 +3,10 @@ title: PreviewResolution
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Represents resolution settings for document preview generation.
 type: docs
-weight: 430
+weight: 380
 url: /net/groupdocs.comparison.options/previewresolution/
 ---
+
 ## PreviewResolution class
 
 Represents resolution settings for document preview generation.

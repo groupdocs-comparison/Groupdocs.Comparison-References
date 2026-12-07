@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.options/pdfcompareoptions/imagesinheritancemode/
 ---
+
 ## PdfCompareOptions.ImagesInheritanceMode property
 
 Specifies the source of images inheritance when image comparison is disabled.

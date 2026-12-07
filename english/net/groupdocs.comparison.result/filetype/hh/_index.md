@@ -6,6 +6,7 @@ type: docs
 weight: 520
 url: /net/groupdocs.comparison.result/filetype/hh/
 ---
+
 ## FileType.HH field
 
 Header information referenced by a C++ source code file

@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison.options/stylesettings/isbold/
 ---
+
 ## StyleSettings.IsBold property
 
 Gets or sets a value indicating whether this is bold.

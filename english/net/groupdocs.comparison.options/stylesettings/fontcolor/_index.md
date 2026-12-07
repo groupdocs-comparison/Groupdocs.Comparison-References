@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.options/stylesettings/fontcolor/
 ---
+
 ## StyleSettings.FontColor property
 
 Gets or sets the font color.

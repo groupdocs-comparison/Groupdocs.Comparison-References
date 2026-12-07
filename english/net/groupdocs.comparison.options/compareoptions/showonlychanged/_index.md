@@ -3,9 +3,10 @@ title: ShowOnlyChanged
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Controls to enable the display of only changed items.
 type: docs
-weight: 260
+weight: 270
 url: /net/groupdocs.comparison.options/compareoptions/showonlychanged/
 ---
+
 ## CompareOptions.ShowOnlyChanged property
 
 Controls to enable the display of only changed items.

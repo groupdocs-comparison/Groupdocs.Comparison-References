@@ -6,6 +6,7 @@ type: docs
 weight: 100
 url: /net/groupdocs.comparison.options/stylesettings/originalsize/
 ---
+
 ## StyleSettings.OriginalSize property
 
 Get or sets the original sizes of comparing documents.

@@ -6,6 +6,7 @@ type: docs
 weight: 260
 url: /net/groupdocs.comparison.result/filetype/dir/
 ---
+
 ## FileType.DIR field
 
 Directory is a location for storing files on computer

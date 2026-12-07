@@ -6,6 +6,7 @@ type: docs
 weight: 340
 url: /net/groupdocs.comparison.result/filetype/dsql/
 ---
+
 ## FileType.DSQL field
 
 Dynamic Structured Query Language format

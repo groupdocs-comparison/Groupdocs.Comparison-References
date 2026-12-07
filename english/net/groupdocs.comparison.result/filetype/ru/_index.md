@@ -6,6 +6,7 @@ type: docs
 weight: 1250
 url: /net/groupdocs.comparison.result/filetype/ru/
 ---
+
 ## FileType.RU field
 
 Rack configuration file format

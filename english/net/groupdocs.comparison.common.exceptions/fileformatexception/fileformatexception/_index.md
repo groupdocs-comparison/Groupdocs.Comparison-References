@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.common.exceptions/fileformatexception/fileformatexception/
 ---
+
 ## FileFormatException constructor
 
 Initializes a new instance of [`FileFormatException`](../../fileformatexception) class.

@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison/
 ---
+
 The namespace provides classes to compare documents for all popular document formats.
 
 ## Classes

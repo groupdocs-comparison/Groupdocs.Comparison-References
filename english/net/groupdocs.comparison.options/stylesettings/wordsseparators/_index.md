@@ -6,6 +6,7 @@ type: docs
 weight: 130
 url: /net/groupdocs.comparison.options/stylesettings/wordsseparators/
 ---
+
 ## StyleSettings.WordsSeparators property
 
 Gets or sets the words separator chars.

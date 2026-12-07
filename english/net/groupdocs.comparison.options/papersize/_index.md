@@ -3,9 +3,10 @@ title: PaperSize
 second_title: GroupDocs.Comparison for .NET API Reference
 description: The option to set the Paper size of the result document after comparison.
 type: docs
-weight: 370
+weight: 240
 url: /net/groupdocs.comparison.options/papersize/
 ---
+
 ## PaperSize enumeration
 
 The option to set the Paper size of the result document after comparison.

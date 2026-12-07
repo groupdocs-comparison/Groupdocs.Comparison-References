@@ -3,9 +3,10 @@ title: RevisionInfo
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Provides information about one revision.
 type: docs
-weight: 590
+weight: 90
 url: /net/groupdocs.comparison.words.revision/revisioninfo/
 ---
+
 ## RevisionInfo class
 
 Provides information about one revision.

@@ -6,6 +6,7 @@ type: docs
 weight: 950
 url: /net/groupdocs.comparison.result/filetype/php/
 ---
+
 ## FileType.PHP field
 
 PHP Programming Language format

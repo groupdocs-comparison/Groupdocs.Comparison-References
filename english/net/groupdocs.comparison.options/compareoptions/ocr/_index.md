@@ -3,9 +3,10 @@ title: Ocr
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Gets or sets settings for comparing documents by their recognised text.
 type: docs
-weight: 180
+weight: 190
 url: /net/groupdocs.comparison.options/compareoptions/ocr/
 ---
+
 ## CompareOptions.Ocr property
 
 Gets or sets settings for comparing documents by their recognised text.

@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.interfaces/idocumentinfo/filetype/
 ---
+
 ## IDocumentInfo.FileType property
 
 Represents file type. Provides methods to obtain list of all file types supported by GroupDocs.Comparison, detect file type by extension etc.

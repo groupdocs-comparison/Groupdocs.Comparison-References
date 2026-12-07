@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison/metered/getconsumptioncredit/
 ---
+
 ## Metered.GetConsumptionCredit method
 
 Retrieves amount of used credits

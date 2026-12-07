@@ -6,6 +6,7 @@ type: docs
 weight: 1270
 url: /net/groupdocs.comparison.result/filetype/sbt/
 ---
+
 ## FileType.SBT field
 
 SBT build tool for Scala format

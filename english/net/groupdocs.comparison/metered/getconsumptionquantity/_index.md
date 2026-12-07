@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison/metered/getconsumptionquantity/
 ---
+
 ## Metered.GetConsumptionQuantity method
 
 Gets consumption quantity

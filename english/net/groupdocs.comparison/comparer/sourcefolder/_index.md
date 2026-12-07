@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison/comparer/sourcefolder/
 ---
+
 ## Comparer.SourceFolder property
 
 Source folder that is being compared.

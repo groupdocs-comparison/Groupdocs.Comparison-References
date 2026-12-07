@@ -3,9 +3,10 @@ title: DiagramMasterSetting
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Diagram master settings.
 type: docs
-weight: 240
+weight: 410
 url: /net/groupdocs.comparison.options/diagrammastersetting/
 ---
+
 ## DiagramMasterSetting class
 
 Diagram master settings.

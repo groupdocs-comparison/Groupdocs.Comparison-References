@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.result/changeinfo/box/
 ---
+
 ## ChangeInfo.Box property
 
 Coordinates of changed element.

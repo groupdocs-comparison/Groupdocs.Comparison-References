@@ -6,6 +6,7 @@ type: docs
 weight: 100
 url: /net/groupdocs.comparison.options/compareoptions/extendedsummarypage/
 ---
+
 ## CompareOptions.ExtendedSummaryPage property
 
 Indicates whether to add extended file comparison information to the summary page or not.

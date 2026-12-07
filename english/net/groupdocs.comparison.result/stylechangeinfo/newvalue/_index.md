@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.result/stylechangeinfo/newvalue/
 ---
+
 ## StyleChangeInfo.NewValue property
 
 Gets or Sets the new value of property.

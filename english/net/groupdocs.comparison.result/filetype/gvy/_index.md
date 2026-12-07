@@ -6,6 +6,7 @@ type: docs
 weight: 460
 url: /net/groupdocs.comparison.result/filetype/gvy/
 ---
+
 ## FileType.GVY field
 
 Source code file written in Groovy format

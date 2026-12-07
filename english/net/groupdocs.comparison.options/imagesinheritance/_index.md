@@ -3,9 +3,10 @@ title: ImagesInheritance
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Source of images inheritance when image comparison is disabled.
 type: docs
-weight: 290
+weight: 220
 url: /net/groupdocs.comparison.options/imagesinheritance/
 ---
+
 ## ImagesInheritance enumeration
 
 Source of images inheritance when image comparison is disabled.

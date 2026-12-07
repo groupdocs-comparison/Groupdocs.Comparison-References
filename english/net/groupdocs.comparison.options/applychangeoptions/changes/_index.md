@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/applychangeoptions/changes/
 ---
+
 ## ApplyChangeOptions.Changes property
 
 List of changes that must be applied to the resulting document.

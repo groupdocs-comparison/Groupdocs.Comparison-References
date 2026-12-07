@@ -6,6 +6,7 @@ type: docs
 weight: 110
 url: /net/groupdocs.comparison.options/compareoptions/foldercomparisonextension/
 ---
+
 ## CompareOptions.FolderComparisonExtension property
 
 Gets or sets the format of the resulting folder comparison file.

@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.words.revision/revisionhandler/revisionhandler/
 ---
+
 ## RevisionHandler(string) {#constructor_2}
 
 Initializes new instance of [`RevisionHandler`](../../revisionhandler) class with the path to the file with revisions.

@@ -6,6 +6,7 @@ type: docs
 weight: 920
 url: /net/groupdocs.comparison.result/filetype/pac/
 ---
+
 ## FileType.PAC field
 
 Proxy Auto-Configuration file for JavaScript function format

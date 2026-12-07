@@ -6,6 +6,7 @@ type: docs
 weight: 1280
 url: /net/groupdocs.comparison.result/filetype/sc/
 ---
+
 ## FileType.SC field
 
 Scala worksheet format

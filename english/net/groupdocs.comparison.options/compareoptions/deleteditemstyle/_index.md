@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.options/compareoptions/deleteditemstyle/
 ---
+
 ## CompareOptions.DeletedItemStyle property
 
 Describes style for deleted components.

@@ -6,6 +6,7 @@ type: docs
 weight: 1410
 url: /net/groupdocs.comparison.result/filetype/vss/
 ---
+
 ## FileType.VSS field
 
 Microsoft Visio 2003-2010 Stencil

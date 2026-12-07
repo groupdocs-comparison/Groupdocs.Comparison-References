@@ -6,6 +6,7 @@ type: docs
 weight: 150
 url: /net/groupdocs.comparison.result/changeinfo/type/
 ---
+
 ## ChangeInfo.Type property
 
 Type of change.

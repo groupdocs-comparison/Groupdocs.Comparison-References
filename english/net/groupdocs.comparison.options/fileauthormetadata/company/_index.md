@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.options/fileauthormetadata/company/
 ---
+
 ## FileAuthorMetadata.Company property
 
 Gets or sets the company.

@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison/document/stream/
 ---
+
 ## Document.Stream property
 
 Document stream.

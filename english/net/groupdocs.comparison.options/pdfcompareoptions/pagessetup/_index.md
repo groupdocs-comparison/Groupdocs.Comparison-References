@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison.options/pdfcompareoptions/pagessetup/
 ---
+
 ## PdfCompareOptions.PagesSetup property
 
 Gets or sets the page range to compare. When null, all pages are compared.

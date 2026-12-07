@@ -6,6 +6,7 @@ type: docs
 weight: 1170
 url: /net/groupdocs.comparison.result/filetype/rake/
 ---
+
 ## FileType.RAKE field
 
 Ruby build automation tool

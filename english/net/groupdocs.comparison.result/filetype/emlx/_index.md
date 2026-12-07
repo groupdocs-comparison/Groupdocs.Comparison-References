@@ -6,6 +6,7 @@ type: docs
 weight: 390
 url: /net/groupdocs.comparison.result/filetype/emlx/
 ---
+
 ## FileType.EMLX field
 
 Apple Mail E-mail File

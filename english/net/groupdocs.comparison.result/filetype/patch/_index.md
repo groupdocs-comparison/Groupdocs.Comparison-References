@@ -6,6 +6,7 @@ type: docs
 weight: 930
 url: /net/groupdocs.comparison.result/filetype/patch/
 ---
+
 ## FileType.PATCH field
 
 List of differences format

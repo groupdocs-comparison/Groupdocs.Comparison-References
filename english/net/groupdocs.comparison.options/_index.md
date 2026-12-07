@@ -6,6 +6,7 @@ type: docs
 weight: 80
 url: /net/groupdocs.comparison.options/
 ---
+
 The namespace provides classes that allows to specify additional options for documents comparison process.
 
 ## Classes

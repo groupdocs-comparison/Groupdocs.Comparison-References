@@ -6,6 +6,7 @@ type: docs
 weight: 1500
 url: /net/groupdocs.comparison.result/filetype/yaml/
 ---
+
 ## FileType.YAML field
 
 Human-readable data-serialization language format

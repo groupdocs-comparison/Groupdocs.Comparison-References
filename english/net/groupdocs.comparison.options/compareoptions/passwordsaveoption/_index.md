@@ -3,9 +3,10 @@ title: PasswordSaveOption
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Gets or sets the password save option.
 type: docs
-weight: 210
+weight: 220
 url: /net/groupdocs.comparison.options/compareoptions/passwordsaveoption/
 ---
+
 ## CompareOptions.PasswordSaveOption property
 
 Gets or sets the password save option.

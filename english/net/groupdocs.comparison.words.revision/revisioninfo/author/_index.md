@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison.words.revision/revisioninfo/author/
 ---
+
 ## RevisionInfo.Author property
 
 Author of revision.

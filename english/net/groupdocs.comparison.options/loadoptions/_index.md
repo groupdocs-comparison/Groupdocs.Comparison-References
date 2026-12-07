@@ -6,6 +6,7 @@ type: docs
 weight: 300
 url: /net/groupdocs.comparison.options/loadoptions/
 ---
+
 ## LoadOptions class
 
 Allows to specify additional options when loading a document.

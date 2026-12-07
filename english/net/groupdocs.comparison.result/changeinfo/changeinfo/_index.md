@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.result/changeinfo/changeinfo/
 ---
+
 ## ChangeInfo constructor
 
 The default constructor.

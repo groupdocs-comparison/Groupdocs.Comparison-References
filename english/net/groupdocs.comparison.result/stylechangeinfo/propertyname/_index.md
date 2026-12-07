@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.result/stylechangeinfo/propertyname/
 ---
+
 ## StyleChangeInfo.PropertyName property
 
 Gets or Sets the name of the property that was changed.

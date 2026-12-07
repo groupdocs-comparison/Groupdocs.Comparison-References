@@ -6,6 +6,7 @@ type: docs
 weight: 100
 url: /net/groupdocs.comparison.result/changeinfo/row/
 ---
+
 ## ChangeInfo.Row property
 
 Zero-based row index of the changed cell. Populated for Cells comparer (XLSX, CSV, ODS, etc.), null otherwise.

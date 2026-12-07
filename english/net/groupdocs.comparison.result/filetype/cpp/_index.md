@@ -6,6 +6,7 @@ type: docs
 weight: 170
 url: /net/groupdocs.comparison.result/filetype/cpp/
 ---
+
 ## FileType.CPP field
 
 C-Based Programming Language format

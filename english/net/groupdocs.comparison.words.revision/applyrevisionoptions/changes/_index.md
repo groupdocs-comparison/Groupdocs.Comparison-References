@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.words.revision/applyrevisionoptions/changes/
 ---
+
 ## ApplyRevisionOptions.Changes property
 
 The list of revisions processed, which will be applied to the resulting document.

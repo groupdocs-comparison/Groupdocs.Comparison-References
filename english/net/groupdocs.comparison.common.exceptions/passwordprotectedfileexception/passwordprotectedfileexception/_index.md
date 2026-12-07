@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.common.exceptions/passwordprotectedfileexception/passwordprotectedfileexception/
 ---
+
 ## PasswordProtectedFileException constructor
 
 Initializes a new instance of [`PasswordProtectedFileException`](../../passwordprotectedfileexception) class.

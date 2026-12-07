@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.options/wordcompareoptions/comparevariableproperty/
 ---
+
 ## WordCompareOptions.CompareVariableProperty property
 
 Gets or sets whether document variable properties (e.g. DOCVARIABLE fields) are compared and differences included in the result.

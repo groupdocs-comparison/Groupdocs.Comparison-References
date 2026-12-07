@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison/comparer/result/
 ---
+
 ## Comparer.Result property
 
 Result document.

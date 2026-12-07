@@ -6,6 +6,7 @@ type: docs
 weight: 140
 url: /net/groupdocs.comparison.result/filetype/cmake/
 ---
+
 ## FileType.CMAKE field
 
 Tool for managing the build process of software

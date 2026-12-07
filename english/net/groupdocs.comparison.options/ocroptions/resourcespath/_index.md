@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison.options/ocroptions/resourcespath/
 ---
+
 ## OcrOptions.ResourcesPath property
 
 Gets or sets the folder that contains the recognition models.

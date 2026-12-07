@@ -6,6 +6,7 @@ type: docs
 weight: 130
 url: /net/groupdocs.comparison.options/compareoptions/headerfooterscomparison/
 ---
+
 ## CompareOptions.HeaderFootersComparison property
 
 Control to turn on comparison of header/footer contents.

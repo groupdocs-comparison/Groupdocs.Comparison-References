@@ -3,9 +3,10 @@ title: Metered
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Provides methods for applying Metered license.
 type: docs
-weight: 180
+weight: 50
 url: /net/groupdocs.comparison/metered/
 ---
+
 ## Metered class
 
 Provides methods for applying Metered license.

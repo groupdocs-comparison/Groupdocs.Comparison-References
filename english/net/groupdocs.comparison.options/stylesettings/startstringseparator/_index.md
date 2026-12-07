@@ -6,6 +6,7 @@ type: docs
 weight: 120
 url: /net/groupdocs.comparison.options/stylesettings/startstringseparator/
 ---
+
 ## StyleSettings.StartStringSeparator property
 
 Gets or sets the begin separator string.

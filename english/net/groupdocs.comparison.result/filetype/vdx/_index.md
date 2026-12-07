@@ -6,6 +6,7 @@ type: docs
 weight: 1370
 url: /net/groupdocs.comparison.result/filetype/vdx/
 ---
+
 ## FileType.VDX field
 
 Microsoft Visio 2003-2010 XML Drawing

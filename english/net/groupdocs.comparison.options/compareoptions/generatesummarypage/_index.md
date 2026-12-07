@@ -6,6 +6,7 @@ type: docs
 weight: 120
 url: /net/groupdocs.comparison.options/compareoptions/generatesummarypage/
 ---
+
 ## CompareOptions.GenerateSummaryPage property
 
 Indicates whether to add summary page with detected changes statistics to resultant document or not.

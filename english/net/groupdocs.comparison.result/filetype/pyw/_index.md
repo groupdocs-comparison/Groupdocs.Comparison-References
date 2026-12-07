@@ -6,6 +6,7 @@ type: docs
 weight: 1160
 url: /net/groupdocs.comparison.result/filetype/pyw/
 ---
+
 ## FileType.PYW field
 
 Files used in Windows to indicate a script needs to be run

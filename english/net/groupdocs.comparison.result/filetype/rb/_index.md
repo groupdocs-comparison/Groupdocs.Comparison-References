@@ -6,6 +6,7 @@ type: docs
 weight: 1180
 url: /net/groupdocs.comparison.result/filetype/rb/
 ---
+
 ## FileType.RB field
 
 Ruby Programming Language format

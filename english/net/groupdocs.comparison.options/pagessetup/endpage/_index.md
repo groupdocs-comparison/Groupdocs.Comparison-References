@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/pagessetup/endpage/
 ---
+
 ## PagesSetup.EndPage property
 
 Gets or sets the 1-based end page number (inclusive). When null, comparison goes to the last page.

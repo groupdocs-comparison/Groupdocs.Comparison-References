@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.logging/consolelogger/error/
 ---
+
 ## ConsoleLogger.Error method
 
 Logs error message.

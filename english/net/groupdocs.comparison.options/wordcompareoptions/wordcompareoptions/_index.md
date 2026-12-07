@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison.options/wordcompareoptions/wordcompareoptions/
 ---
+
 ## WordCompareOptions constructor
 
 Initializes a new instance of the [`WordCompareOptions`](../../wordcompareoptions) class.

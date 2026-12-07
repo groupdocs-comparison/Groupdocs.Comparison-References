@@ -6,6 +6,7 @@ type: docs
 weight: 130
 url: /net/groupdocs.comparison.result/changeinfo/targettext/
 ---
+
 ## ChangeInfo.TargetText property
 
 Changed text of target document.

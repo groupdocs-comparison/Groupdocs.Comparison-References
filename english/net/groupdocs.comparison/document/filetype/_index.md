@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison/document/filetype/
 ---
+
 ## Document.FileType property
 
 Document file type.

@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison.options/previewresolution/horizontalresolution/
 ---
+
 ## PreviewResolution.HorizontalResolution property
 
 Horizontal resolution in DPI (dots per inch).

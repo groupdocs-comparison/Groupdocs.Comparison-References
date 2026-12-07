@@ -6,6 +6,7 @@ type: docs
 weight: 440
 url: /net/groupdocs.comparison.result/filetype/gradle/
 ---
+
 ## FileType.GRADLE field
 
 Build-automation system format

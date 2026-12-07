@@ -6,6 +6,7 @@ type: docs
 weight: 40
 url: /net/groupdocs.comparison.options/pdfcompareoptions/displaymode/
 ---
+
 ## PdfCompareOptions.DisplayMode property
 
 Gets or sets how the comparison result document is laid out. The default value is Inline.

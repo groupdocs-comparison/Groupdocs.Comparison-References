@@ -3,9 +3,10 @@ title: MergeType
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Enumerates the type of cell merge.
 type: docs
-weight: 10
+weight: 580
 url: /net/groupdocs.comparison.cells.style/mergetype/
 ---
+
 ## MergeType enumeration
 
 Enumerates the type of cell merge.

@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /net/groupdocs.comparison/comparersettings/comparersettings/
 ---
+
 ## ComparerSettings constructor
 
 The default constructor.

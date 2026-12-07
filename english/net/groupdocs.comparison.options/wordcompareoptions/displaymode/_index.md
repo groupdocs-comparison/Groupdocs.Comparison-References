@@ -6,6 +6,7 @@ type: docs
 weight: 50
 url: /net/groupdocs.comparison.options/wordcompareoptions/displaymode/
 ---
+
 ## WordCompareOptions.DisplayMode property
 
 Gets or sets how comparison results are displayed: as Word revisions in Track Changes mode (Revisions) or as highlighted changes rendered directly into the document (Highlight).

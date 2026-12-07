@@ -6,6 +6,7 @@ type: docs
 weight: 30
 url: /net/groupdocs.comparison/comparer/source/
 ---
+
 ## Comparer.Source property
 
 Source file that is being compared.

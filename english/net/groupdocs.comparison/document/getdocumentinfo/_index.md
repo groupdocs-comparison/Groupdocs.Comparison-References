@@ -6,6 +6,7 @@ type: docs
 weight: 80
 url: /net/groupdocs.comparison/document/getdocumentinfo/
 ---
+
 ## Document.GetDocumentInfo method
 
 Gets information about document - document type, pages count, page sizes etc.

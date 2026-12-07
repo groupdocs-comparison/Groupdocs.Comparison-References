@@ -3,9 +3,10 @@ title: WordCompareOptions.ComparisonDisplayMode
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Defines how Word comparison results are displayed for WordCompareOptions./wordcompareoptions.
 type: docs
-weight: 480
+weight: 600
 url: /net/groupdocs.comparison.options/wordcompareoptions.comparisondisplaymode/
 ---
+
 ## WordCompareOptions.ComparisonDisplayMode enumeration
 
 Defines how Word comparison results are displayed for [`WordCompareOptions`](../wordcompareoptions).

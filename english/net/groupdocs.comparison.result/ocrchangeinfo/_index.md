@@ -3,9 +3,10 @@ title: OcrChangeInfo
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Represents information about a change found by comparing recognized text.
 type: docs
-weight: 520
+weight: 140
 url: /net/groupdocs.comparison.result/ocrchangeinfo/
 ---
+
 ## OcrChangeInfo class
 
 Represents information about a change found by comparing recognized text.

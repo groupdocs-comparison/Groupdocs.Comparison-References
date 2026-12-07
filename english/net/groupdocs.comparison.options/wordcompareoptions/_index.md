@@ -3,9 +3,10 @@ title: WordCompareOptions
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Word document specific compare options. Inherits common options from CompareOptions./compareoptions.
 type: docs
-weight: 470
+weight: 440
 url: /net/groupdocs.comparison.options/wordcompareoptions/
 ---
+
 ## WordCompareOptions class
 
 Word document specific compare options. Inherits common options from [`CompareOptions`](../compareoptions).
@@ -40,6 +41,7 @@ public class WordCompareOptions : CompareOptions
 | [FolderComparisonExtension](../../groupdocs.comparison.options/compareoptions/foldercomparisonextension) { get; set; } | Gets or sets the format of the resulting folder comparison file. |
 | [GenerateSummaryPage](../../groupdocs.comparison.options/compareoptions/generatesummarypage) { get; set; } | Indicates whether to add summary page with detected changes statistics to resultant document or not. |
 | [HeaderFootersComparison](../../groupdocs.comparison.options/compareoptions/headerfooterscomparison) { get; set; } | Control to turn on comparison of header/footer contents. |
+| [IgnoreCase](../../groupdocs.comparison.options/compareoptions/ignorecase) { get; set; } | Indicates whether to ignore character case when comparing text. |
 | [IgnoreChangeSettings](../../groupdocs.comparison.options/compareoptions/ignorechangesettings) { get; set; } | Gets or sets settings to ignore changes based on similarity. |
 | [InsertedItemStyle](../../groupdocs.comparison.options/compareoptions/inserteditemstyle) { get; set; } | Describes style for inserted components. |
 | [LeaveGaps](../../groupdocs.comparison.options/wordcompareoptions/leavegaps) { get; set; } | Gets or sets whether empty lines are left in place of inserted or deleted content to preserve layout and line count; used with [`ShowInsertedContent`](../compareoptions/showinsertedcontent) and [`ShowDeletedContent`](../compareoptions/showdeletedcontent). |

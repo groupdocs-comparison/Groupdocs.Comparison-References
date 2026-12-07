@@ -6,6 +6,7 @@ type: docs
 weight: 80
 url: /net/groupdocs.comparison.options/wordcompareoptions/revisionauthorname/
 ---
+
 ## WordCompareOptions.RevisionAuthorName property
 
 Gets or sets the author name used for revisions when !:WordTrackChanges is enabled. If set, this name is applied to revision markup in the result document.

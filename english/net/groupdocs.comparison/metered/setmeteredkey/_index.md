@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /net/groupdocs.comparison/metered/setmeteredkey/
 ---
+
 ## Metered.SetMeteredKey method
 
 Sets metered public and private key

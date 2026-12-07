@@ -6,6 +6,7 @@ type: docs
 weight: 310
 url: /net/groupdocs.comparison.result/filetype/dot/
 ---
+
 ## FileType.DOT field
 
 Microsoft Word 97-2003 Template

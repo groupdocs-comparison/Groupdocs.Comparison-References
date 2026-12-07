@@ -6,6 +6,7 @@ type: docs
 weight: 60
 url: /net/groupdocs.comparison.localization/
 ---
+
 The namespace provides classes checking supported locales.
 
 ## Classes
