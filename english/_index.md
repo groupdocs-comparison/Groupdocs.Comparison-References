@@ -1,7 +1,7 @@
 ---
 title: "GroupDocs.Comparison"
 linktitle: "GroupDocs.Comparison"
-description: "GroupDocs.Comparison API reference for .NET, Java, Node.js, and Python — Detect and merge changes in text, style, and formatting across documents."
+description: "GroupDocs.Comparison API reference for .NET, Java, and Python — Detect and merge changes in text, style, and formatting across documents."
 keywords: "GroupDocs.Comparison, comparison API, API reference, .NET, Java, Python, document processing"
 additionalTitle: "GroupDocs API References"
 type: docs
@@ -12,27 +12,27 @@ lead: "Detect and merge changes in text, style, and formatting across documents.
 
 platforms:
   - name: ".NET"
-    version: "26.5.0"
-    versionUrl: "https://www.nuget.org/packages/groupdocs.comparison/26.5.0"
+    version: "26.10.0"
+    versionUrl: "https://www.nuget.org/packages/groupdocs.comparison/26.10.0"
     key: net
     ref: "/net/"
     install: "dotnet add package GroupDocs.Comparison"
   - name: "Java"
-    version: "26.5.0"
-    versionUrl: "https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-comparison/26.5/"
+    version: "26.11.0"
+    versionUrl: "https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-comparison/26.11/"
     key: java
     ref: "/java/"
     install: "com.groupdocs:groupdocs-comparison"
   - name: "Python via .NET"
-    version: "26.5.0"
-    versionUrl: "https://pypi.org/project/groupdocs-comparison-net/26.5.0/"
+    version: "26.12.0"
+    versionUrl: "https://pypi.org/project/groupdocs-comparison-net/26.12.0/"
     key: python
     ref: "/python-net/"
     install: "pip install groupdocs-comparison-net"
 
 formats: ["PDF", "Word", "Excel", "PowerPoint", "Text", "Images"]
 formatsCount: "50+"
-formatsNote: "…and 40+ more document and image formats."
+formatsNote: "...and more document, image, email, CAD, and source code formats."
 
 capabilities:
   - "Compare text, styles & formatting"
