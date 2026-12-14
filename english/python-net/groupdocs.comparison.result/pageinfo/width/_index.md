@@ -1,7 +1,7 @@
 ---
 title: width property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The page width."
 type: docs
 url: /python-net/groupdocs.comparison.result/pageinfo/width/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2030
 
 
 ## width property
+
+The page width.
 
 ### Definition:
 ```python

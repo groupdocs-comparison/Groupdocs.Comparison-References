@@ -1,18 +1,17 @@
-﻿---
-title: SQL property
+---
+title: SQL field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Structured Query Language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/sql/
 is_root: false
-weight: 1370
+weight: 4470
 ---
 
-## SQL property
 
+## SQL field
 
 Structured Query Language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

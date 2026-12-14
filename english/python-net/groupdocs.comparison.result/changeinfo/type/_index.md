@@ -1,15 +1,17 @@
 ---
 title: type property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The type of change."
 type: docs
 url: /python-net/groupdocs.comparison.result/changeinfo/type/
 is_root: false
-weight: 2110
+weight: 2140
 ---
 
 
 ## type property
+
+The type of change.
 
 ### Definition:
 ```python

@@ -1,18 +1,17 @@
-﻿---
-title: NQP property
+---
+title: NQP field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Intermediate language used to build the Rakudo Perl 6 compiler"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/nqp/
 is_root: false
-weight: 870
+weight: 4160
 ---
 
-## NQP property
 
+## NQP field
 
 Intermediate language used to build the Rakudo Perl 6 compiler
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

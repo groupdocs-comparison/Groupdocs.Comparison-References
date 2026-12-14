@@ -1,15 +1,17 @@
 ---
 title: show_revisions property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The property indicates whether to display other revisions in the resulting document."
 type: docs
 url: /python-net/groupdocs.comparison.options/compareoptions/show_revisions/
 is_root: false
-weight: 2340
+weight: 2350
 ---
 
 
 ## show_revisions property
+
+The property indicates whether to display other revisions in the resulting document.
 
 ### Definition:
 ```python

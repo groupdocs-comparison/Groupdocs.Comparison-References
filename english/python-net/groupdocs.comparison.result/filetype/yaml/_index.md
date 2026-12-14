@@ -1,18 +1,17 @@
-﻿---
-title: YAML property
+---
+title: YAML field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Human-readable data-serialization language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/yaml/
 is_root: false
-weight: 1550
+weight: 4500
 ---
 
-## YAML property
 
+## YAML field
 
 Human-readable data-serialization language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

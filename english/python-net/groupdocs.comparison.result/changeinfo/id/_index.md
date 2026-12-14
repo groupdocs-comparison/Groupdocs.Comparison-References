@@ -1,15 +1,17 @@
 ---
 title: id property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The identifier of the change."
 type: docs
 url: /python-net/groupdocs.comparison.result/changeinfo/id/
 is_root: false
-weight: 2050
+weight: 2070
 ---
 
 
 ## id property
+
+The identifier of the change.
 
 ### Definition:
 ```python

@@ -1,7 +1,7 @@
 ---
 title: x property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The X coordinate."
 type: docs
 url: /python-net/groupdocs.comparison.result/rectangle/x/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2030
 
 
 ## x property
+
+The X coordinate.
 
 ### Definition:
 ```python

@@ -1,18 +1,17 @@
-﻿---
-title: DWG property
+---
+title: DWG field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Autodesk Design Data Formats"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/dwg/
 is_root: false
-weight: 400
+weight: 3470
 ---
 
-## DWG property
 
+## DWG field
 
 Autodesk Design Data Formats
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

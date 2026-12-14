@@ -1,7 +1,7 @@
 ---
 title: page_count property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The number of pages in the document."
 type: docs
 url: /python-net/groupdocs.comparison.interfaces/idocumentinfo/page_count/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2020
 
 
 ## page_count property
+
+The number of pages in the document.
 
 ### Definition:
 ```python

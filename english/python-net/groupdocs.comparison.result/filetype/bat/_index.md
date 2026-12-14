@@ -1,18 +1,17 @@
-﻿---
-title: BAT property
+---
+title: BAT field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Script file in DOS, OS/2 and Microsoft Windows"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/bat/
 is_root: false
-weight: 110
+weight: 3050
 ---
 
-## BAT property
 
+## BAT field
 
 Script file in DOS, OS/2 and Microsoft Windows
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

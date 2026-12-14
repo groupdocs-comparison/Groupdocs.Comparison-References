@@ -1,18 +1,17 @@
-﻿---
-title: DOTX property
+---
+title: DOTX field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Microsoft Word Template"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/dotx/
 is_root: false
-weight: 380
+weight: 3150
 ---
 
-## DOTX property
 
+## DOTX field
 
 Microsoft Word Template
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

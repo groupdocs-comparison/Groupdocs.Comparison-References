@@ -1,18 +1,17 @@
-﻿---
-title: PAC property
+---
+title: PAC field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Proxy Auto-Configuration file for JavaScript function format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/pac/
 is_root: false
-weight: 970
+weight: 3780
 ---
 
-## PAC property
 
+## PAC field
 
 Proxy Auto-Configuration file for JavaScript function format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

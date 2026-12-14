@@ -1,11 +1,11 @@
 ---
 title: groupdocs.comparison.localization
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Types under groupdocs.comparison.localization."
 type: docs
 url: /python-net/groupdocs.comparison.localization/
 is_root: false
-weight: 30
+weight: 60
 ---
 
 
@@ -14,4 +14,4 @@ Types under `groupdocs.comparison.localization`.
 ### Classes
 | Class | Description |
 | :- | :- |
-| [`SupportedLocales`](/comparison/python-net/groupdocs.comparison.localization/supportedlocales/) |  |
+| [`SupportedLocales`](/comparison/python-net/groupdocs.comparison.localization/supportedlocales/) | Provides methods for checking supported locales of GroupDocs.Comparison. |

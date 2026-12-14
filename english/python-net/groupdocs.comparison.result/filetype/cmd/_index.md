@@ -1,18 +1,17 @@
-﻿---
-title: CMD property
+---
+title: CMD field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Script file in DOS, OS/2 and Microsoft Windows"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/cmd/
 is_root: false
-weight: 200
+weight: 3060
 ---
 
-## CMD property
 
+## CMD field
 
 Script file in DOS, OS/2 and Microsoft Windows
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

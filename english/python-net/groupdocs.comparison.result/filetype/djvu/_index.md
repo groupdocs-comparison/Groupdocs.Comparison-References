@@ -1,18 +1,17 @@
-﻿---
-title: DJVU property
+---
+title: DJVU field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Deja Vu format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/djvu/
 is_root: false
-weight: 320
+weight: 3460
 ---
 
-## DJVU property
 
+## DJVU field
 
 Deja Vu format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

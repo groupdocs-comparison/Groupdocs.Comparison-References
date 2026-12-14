@@ -1,15 +1,17 @@
 ---
 title: style_changes property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The array of style changes."
 type: docs
 url: /python-net/groupdocs.comparison.result/changeinfo/style_changes/
 is_root: false
-weight: 2080
+weight: 2110
 ---
 
 
 ## style_changes property
+
+The array of style changes.
 
 ### Definition:
 ```python

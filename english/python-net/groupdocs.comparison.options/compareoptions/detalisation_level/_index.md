@@ -1,7 +1,7 @@
 ---
 title: detalisation_level property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The comparison detail level."
 type: docs
 url: /python-net/groupdocs.comparison.options/compareoptions/detalisation_level/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2090
 
 
 ## detalisation_level property
+
+The comparison detail level.
 
 ### Definition:
 ```python

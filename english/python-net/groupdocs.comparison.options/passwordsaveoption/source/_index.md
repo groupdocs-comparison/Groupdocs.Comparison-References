@@ -1,7 +1,7 @@
 ---
 title: SOURCE field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Source password."
 type: docs
 url: /python-net/groupdocs.comparison.options/passwordsaveoption/source/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3020
 
 
 ## SOURCE field
+
+Source password.
 
 ### Value
 `1`

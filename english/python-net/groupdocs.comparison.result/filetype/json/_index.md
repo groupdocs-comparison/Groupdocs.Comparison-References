@@ -1,18 +1,17 @@
-﻿---
-title: JSON property
+---
+title: JSON field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Lightweight format for storing and transporting data"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/json/
 is_root: false
-weight: 680
+weight: 3790
 ---
 
-## JSON property
 
+## JSON field
 
 Lightweight format for storing and transporting data
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

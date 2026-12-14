@@ -1,7 +1,7 @@
 ---
 title: height property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The height of the rectangle."
 type: docs
 url: /python-net/groupdocs.comparison.result/rectangle/height/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2010
 
 
 ## height property
+
+The height of the rectangle.
 
 ### Definition:
 ```python

@@ -1,18 +1,17 @@
-﻿---
-title: PPTX property
+---
+title: PPTX field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Microsoft PowerPoint Presentation"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/pptx/
 is_root: false
-weight: 1160
+weight: 3260
 ---
 
-## PPTX property
 
+## PPTX field
 
 Microsoft PowerPoint Presentation
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

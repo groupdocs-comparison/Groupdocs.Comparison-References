@@ -1,18 +1,17 @@
-﻿---
-title: PATCH property
+---
+title: PATCH field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "List of differences format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/patch/
 is_root: false
-weight: 980
+weight: 3690
 ---
 
-## PATCH property
 
+## PATCH field
 
 List of differences format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

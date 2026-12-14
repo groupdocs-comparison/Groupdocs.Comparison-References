@@ -1,7 +1,7 @@
 ---
 title: ComparisonDisplayMode class
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "ComparisonDisplayMode enum — GroupDocs.Comparison for Python via .NET API reference."
 type: docs
 url: /python-net/groupdocs.comparison.options/comparisondisplaymode/
 is_root: false
@@ -16,8 +16,9 @@ The ComparisonDisplayMode type exposes the following members:
 ### Fields
 | Field | Description |
 | :- | :- |
-| [REVISIONS](/comparison/python-net/groupdocs.comparison.options/comparisondisplaymode/revisions/) |  |
-| [HIGHLIGHT](/comparison/python-net/groupdocs.comparison.options/comparisondisplaymode/highlight/) |  |
+| [INLINE](/comparison/python-net/groupdocs.comparison.options/comparisondisplaymode/inline/) |  |
+| [SIDE_BY_SIDE](/comparison/python-net/groupdocs.comparison.options/comparisondisplaymode/side_by_side/) |  |
+| [INTERLEAVED](/comparison/python-net/groupdocs.comparison.options/comparisondisplaymode/interleaved/) |  |
 
 ### See Also
 * module [`groupdocs.comparison.options`](/comparison/python-net/groupdocs.comparison.options/)

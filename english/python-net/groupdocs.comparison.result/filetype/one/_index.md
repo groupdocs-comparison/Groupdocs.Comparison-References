@@ -1,18 +1,17 @@
-﻿---
-title: ONE property
+---
+title: ONE field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Microsoft OneNote Document"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/one/
 is_root: false
-weight: 930
+weight: 3330
 ---
 
-## ONE property
 
+## ONE field
 
 Microsoft OneNote Document
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

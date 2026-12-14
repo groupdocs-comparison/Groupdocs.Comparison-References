@@ -1,18 +1,17 @@
-﻿---
-title: MLI property
+---
+title: MLI field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Caml Programming Language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/mli/
 is_root: false
-weight: 840
+weight: 4000
 ---
 
-## MLI property
 
+## MLI field
 
 Caml Programming Language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

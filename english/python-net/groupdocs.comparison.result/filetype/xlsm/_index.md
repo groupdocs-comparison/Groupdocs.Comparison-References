@@ -1,18 +1,17 @@
-﻿---
-title: XLSM property
+---
+title: XLSM field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Microsoft Excel Macro-Enabled Worksheet"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/xlsm/
 is_root: false
-weight: 1510
+weight: 3210
 ---
 
-## XLSM property
 
+## XLSM field
 
 Microsoft Excel Macro-Enabled Worksheet
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

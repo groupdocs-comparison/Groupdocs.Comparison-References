@@ -1,7 +1,7 @@
 ---
 title: ignore_percent property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The sensitivity for ignoring changes; changes are ignored if the similarity is less than the specified value."
 type: docs
 url: /python-net/groupdocs.comparison.options/ignorechangesensitivitysettings/ignore_percent/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2020
 
 
 ## ignore_percent property
+
+The sensitivity for ignoring changes; changes are ignored if the similarity is less than the specified value.
 
 ### Definition:
 ```python

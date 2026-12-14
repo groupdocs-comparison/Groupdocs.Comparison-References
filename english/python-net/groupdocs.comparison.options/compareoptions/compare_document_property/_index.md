@@ -1,7 +1,7 @@
 ---
 title: compare_document_property property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The control to turn on comparison of built and custom properties in Word format."
 type: docs
 url: /python-net/groupdocs.comparison.options/compareoptions/compare_document_property/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2050
 
 
 ## compare_document_property property
+
+The control to turn on comparison of built and custom properties in Word format.
 
 ### Definition:
 ```python

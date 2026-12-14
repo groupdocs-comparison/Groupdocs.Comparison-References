@@ -1,30 +1,25 @@
-﻿---
-title: MergeType enumeration
+---
+title: MergeType class
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "MergeType enum — GroupDocs.Comparison for Python via .NET API reference."
 type: docs
 url: /python-net/groupdocs.comparison.cells.style/mergetype/
 is_root: false
 weight: 10
 ---
 
-## MergeType enumeration
 
-Enumerates the type of cell merge.
-
-
+## MergeType class
 
 The MergeType type exposes the following members:
 
 ### Fields
 | Field | Description |
 | :- | :- |
-| NONE | Cell does not merge. |
-| HORIZONTAL | Cell merges along row. |
-| VERTICAL | Cell merges along column. |
-| RANGE | Cell merges along row and column creating area. |
-
-
+| [NONE](/comparison/python-net/groupdocs.comparison.cells.style/mergetype/none/) | Cell does not merge. |
+| [HORIZONTAL](/comparison/python-net/groupdocs.comparison.cells.style/mergetype/horizontal/) | Cell merges along row. |
+| [VERTICAL](/comparison/python-net/groupdocs.comparison.cells.style/mergetype/vertical/) | Cell merges along column. |
+| [RANGE](/comparison/python-net/groupdocs.comparison.cells.style/mergetype/range/) | Cell merges along row and column creating area. |
 
 ### See Also
-* module [`groupdocs.comparison.cells.style`](..)
+* module [`groupdocs.comparison.cells.style`](/comparison/python-net/groupdocs.comparison.cells.style/)

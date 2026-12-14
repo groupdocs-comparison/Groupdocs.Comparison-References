@@ -1,18 +1,17 @@
-﻿---
-title: XLT property
+---
+title: XLT field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Microsoft Excel template"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/xlt/
 is_root: false
-weight: 1530
+weight: 3170
 ---
 
-## XLT property
 
+## XLT field
 
 Microsoft Excel template
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

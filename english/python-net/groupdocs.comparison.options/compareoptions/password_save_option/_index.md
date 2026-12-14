@@ -1,15 +1,17 @@
 ---
 title: password_save_option property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The password save option."
 type: docs
 url: /python-net/groupdocs.comparison.options/compareoptions/password_save_option/
 is_root: false
-weight: 2260
+weight: 2270
 ---
 
 
 ## password_save_option property
+
+The password save option.
 
 ### Definition:
 ```python

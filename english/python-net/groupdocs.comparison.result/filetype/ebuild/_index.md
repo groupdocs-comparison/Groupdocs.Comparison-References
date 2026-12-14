@@ -1,18 +1,17 @@
-﻿---
-title: EBUILD property
+---
+title: EBUILD field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Specialized bash script which automates compilation and installation procedures for software packages"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/ebuild/
 is_root: false
-weight: 420
+weight: 4460
 ---
 
-## EBUILD property
 
+## EBUILD field
 
 Specialized bash script which automates compilation and installation procedures for software packages
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

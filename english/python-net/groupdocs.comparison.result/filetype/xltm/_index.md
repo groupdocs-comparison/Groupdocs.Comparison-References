@@ -1,18 +1,17 @@
-﻿---
-title: XLTM property
+---
+title: XLTM field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Microsoft Excel macro-enabled template"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/xltm/
 is_root: false
-weight: 1540
+weight: 3190
 ---
 
-## XLTM property
 
+## XLTM field
 
 Microsoft Excel macro-enabled template
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

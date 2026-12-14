@@ -1,18 +1,17 @@
-﻿---
-title: MHTML property
+---
+title: MHTML field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Mime HTML"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/mhtml/
 is_root: false
-weight: 790
+weight: 3430
 ---
 
-## MHTML property
 
+## MHTML field
 
 Mime HTML
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

@@ -1,15 +1,17 @@
 ---
 title: revision_author_name property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The revision author name."
 type: docs
 url: /python-net/groupdocs.comparison.options/compareoptions/revision_author_name/
 is_root: false
-weight: 2270
+weight: 2280
 ---
 
 
 ## revision_author_name property
+
+The revision author name. Enabled if not null. Used when `word_track_changes` is True.
 
 ### Definition:
 ```python

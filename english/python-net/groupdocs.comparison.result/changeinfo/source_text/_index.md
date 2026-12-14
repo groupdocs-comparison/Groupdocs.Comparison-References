@@ -1,15 +1,17 @@
 ---
 title: source_text property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The changed text of the source document."
 type: docs
 url: /python-net/groupdocs.comparison.result/changeinfo/source_text/
 is_root: false
-weight: 2070
+weight: 2100
 ---
 
 
 ## source_text property
+
+The changed text of the source document.
 
 ### Definition:
 ```python

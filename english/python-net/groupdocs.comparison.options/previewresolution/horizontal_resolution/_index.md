@@ -1,7 +1,7 @@
 ---
 title: horizontal_resolution property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The horizontal resolution in DPI (dots per inch)."
 type: docs
 url: /python-net/groupdocs.comparison.options/previewresolution/horizontal_resolution/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2010
 
 
 ## horizontal_resolution property
+
+The horizontal resolution in DPI (dots per inch).
 
 ### Definition:
 ```python

@@ -1,18 +1,17 @@
-﻿---
-title: OTP property
+---
+title: OTP field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "OpenDocument Presentation Template"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/otp/
 is_root: false
-weight: 940
+weight: 3360
 ---
 
-## OTP property
 
+## OTP field
 
 OpenDocument Presentation Template
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

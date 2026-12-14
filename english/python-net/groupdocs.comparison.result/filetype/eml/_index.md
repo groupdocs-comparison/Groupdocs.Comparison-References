@@ -1,18 +1,17 @@
-﻿---
-title: EML property
+---
+title: EML field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "E-mail Message"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/eml/
 is_root: false
-weight: 430
+weight: 3540
 ---
 
-## EML property
 
+## EML field
 
 E-mail Message
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

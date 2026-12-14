@@ -1,7 +1,7 @@
 ---
 title: end_string_separator property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The end separator string."
 type: docs
 url: /python-net/groupdocs.comparison.options/stylesettings/end_string_separator/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2020
 
 
 ## end_string_separator property
+
+The end separator string.
 
 ### Definition:
 ```python

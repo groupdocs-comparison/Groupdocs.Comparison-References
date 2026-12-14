@@ -1,7 +1,7 @@
 ---
 title: new_value property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The new value of the property."
 type: docs
 url: /python-net/groupdocs.comparison.result/stylechangeinfo/new_value/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2010
 
 
 ## new_value property
+
+The new value of the property.
 
 ### Definition:
 ```python

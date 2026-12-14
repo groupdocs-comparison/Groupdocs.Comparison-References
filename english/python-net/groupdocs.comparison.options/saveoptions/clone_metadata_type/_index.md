@@ -1,7 +1,7 @@
 ---
 title: clone_metadata_type property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The value indicating whether metadata should be cloned to the target document."
 type: docs
 url: /python-net/groupdocs.comparison.options/saveoptions/clone_metadata_type/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2010
 
 
 ## clone_metadata_type property
+
+The value indicating whether metadata should be cloned to the target document.
 
 ### Definition:
 ```python

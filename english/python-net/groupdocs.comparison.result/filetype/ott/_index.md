@@ -1,18 +1,17 @@
-﻿---
-title: OTT property
+---
+title: OTT field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "OpenDocument Text Template"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/ott/
 is_root: false
-weight: 950
+weight: 3380
 ---
 
-## OTT property
 
+## OTT field
 
 OpenDocument Text Template
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

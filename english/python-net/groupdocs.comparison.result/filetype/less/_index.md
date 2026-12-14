@@ -1,18 +1,17 @@
-﻿---
-title: LESS property
+---
+title: LESS field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Dynamic preprocessor style sheet language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/less/
 is_root: false
-weight: 690
+weight: 3870
 ---
 
-## LESS property
 
+## LESS field
 
 Dynamic preprocessor style sheet language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

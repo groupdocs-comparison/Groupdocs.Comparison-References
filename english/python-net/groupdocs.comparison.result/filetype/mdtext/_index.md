@@ -1,18 +1,17 @@
-﻿---
-title: MDTEXT property
+---
+title: MDTEXT field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Markdown Language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/mdtext/
 is_root: false
-weight: 760
+weight: 3980
 ---
 
-## MDTEXT property
 
+## MDTEXT field
 
 Markdown Language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

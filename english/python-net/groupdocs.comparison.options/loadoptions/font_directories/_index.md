@@ -1,7 +1,7 @@
 ---
 title: font_directories property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The list of font directories to load."
 type: docs
 url: /python-net/groupdocs.comparison.options/loadoptions/font_directories/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2020
 
 
 ## font_directories property
+
+The list of font directories to load.
 
 ### Definition:
 ```python

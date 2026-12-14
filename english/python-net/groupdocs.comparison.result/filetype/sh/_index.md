@@ -1,18 +1,17 @@
-﻿---
-title: SH property
+---
+title: SH field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Script programmed for bash format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/sh/
 is_root: false
-weight: 1360
+weight: 4430
 ---
 
-## SH property
 
+## SH field
 
 Script programmed for bash format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

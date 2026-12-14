@@ -1,7 +1,7 @@
 ---
 title: __init__ constructor
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Constructor for the LoadOptions class — GroupDocs.Comparison for Python via .NET."
 type: docs
 url: /python-net/groupdocs.comparison.options/loadoptions/__init__/
 is_root: false

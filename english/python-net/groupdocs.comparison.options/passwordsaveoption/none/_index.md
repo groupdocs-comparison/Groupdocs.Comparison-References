@@ -1,7 +1,7 @@
 ---
 title: NONE field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Default password."
 type: docs
 url: /python-net/groupdocs.comparison.options/passwordsaveoption/none/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3010
 
 
 ## NONE field
+
+Default password.
 
 ### Value
 `0`

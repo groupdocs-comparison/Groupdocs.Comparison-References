@@ -1,7 +1,7 @@
 ---
 title: calculate_coordinates_mode property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The coordinate calculation mode for changed components."
 type: docs
 url: /python-net/groupdocs.comparison.options/compareoptions/calculate_coordinates_mode/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2020
 
 
 ## calculate_coordinates_mode property
+
+The coordinate calculation mode for changed components.
 
 ### Definition:
 ```python

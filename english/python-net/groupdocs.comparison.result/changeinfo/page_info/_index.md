@@ -1,15 +1,17 @@
 ---
 title: page_info property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The page where the current change is placed."
 type: docs
 url: /python-net/groupdocs.comparison.result/changeinfo/page_info/
 is_root: false
-weight: 2060
+weight: 2080
 ---
 
 
 ## page_info property
+
+The page where the current change is placed.
 
 ### Definition:
 ```python

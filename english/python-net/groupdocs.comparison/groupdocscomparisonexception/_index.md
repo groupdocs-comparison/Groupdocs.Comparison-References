@@ -1,11 +1,11 @@
 ---
 title: GroupDocsComparisonException class
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Product-root exception for 'comparison' — every"
 type: docs
 url: /python-net/groupdocs.comparison/groupdocscomparisonexception/
 is_root: false
-weight: 70
+weight: 40
 ---
 
 

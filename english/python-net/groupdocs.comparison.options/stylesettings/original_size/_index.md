@@ -1,7 +1,7 @@
 ---
 title: original_size property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The original sizes of comparing documents."
 type: docs
 url: /python-net/groupdocs.comparison.options/stylesettings/original_size/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2090
 
 
 ## original_size property
+
+The original sizes of comparing documents.
 
 ### Definition:
 ```python

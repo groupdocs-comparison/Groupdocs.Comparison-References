@@ -1,17 +1,18 @@
-﻿---
+---
 title: type property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The RevisionHandler type, which determines how the Action (accept or reject) logic behaves."
 type: docs
 url: /python-net/groupdocs.comparison.words.revision/revisioninfo/type/
 is_root: false
-weight: 60
+weight: 2040
 ---
+
 
 ## type property
 
+The RevisionHandler type, which determines how the Action (accept or reject) logic behaves.
 
-RevisionHandler type, depending on the type the Action (accept or reject) logic changes.
 ### Definition:
 ```python
 @property
@@ -20,6 +21,4 @@ def type(self):
 ```
 
 ### See Also
-* module [`groupdocs.comparison.words.revision`](../../)
-* class [`RevisionInfo`](/comparison/python-net/groupdocs.comparison.words.revision/revisioninfo)
-* class [`RevisionType`](/comparison/python-net/groupdocs.comparison.words.revision/revisiontype)
+* class [`RevisionInfo`](/comparison/python-net/groupdocs.comparison.words.revision/revisioninfo/)

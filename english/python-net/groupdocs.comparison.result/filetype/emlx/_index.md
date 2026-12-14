@@ -1,18 +1,17 @@
-﻿---
-title: EMLX property
+---
+title: EMLX field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Apple Mail E-mail File"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/emlx/
 is_root: false
-weight: 440
+weight: 3550
 ---
 
-## EMLX property
 
+## EMLX field
 
 Apple Mail E-mail File
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

@@ -1,18 +1,17 @@
-﻿---
-title: AS3 property
+---
+title: AS3 field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "ActionScript Programming Language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/as3/
 is_root: false
-weight: 70
+weight: 3030
 ---
 
-## AS3 property
 
+## AS3 field
 
 ActionScript Programming Language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

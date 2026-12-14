@@ -1,15 +1,17 @@
 ---
 title: OriginalSize class
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Represents original page size."
 type: docs
 url: /python-net/groupdocs.comparison.options/originalsize/
 is_root: false
-weight: 150
+weight: 180
 ---
 
 
 ## OriginalSize class
+
+Represents original page size. Used only for comparing image with different formats.
 
 The OriginalSize type exposes the following members:
 
@@ -18,16 +20,11 @@ The OriginalSize type exposes the following members:
 | :- | :- |
 | [__init__](/comparison/python-net/groupdocs.comparison.options/originalsize/__init__/) |  |
 
-### Methods
-| Method | Description |
-| :- | :- |
-| [_init_noargs](/comparison/python-net/groupdocs.comparison.options/originalsize/_init_noargs/) |  |
-
 ### Properties
 | Property | Description |
 | :- | :- |
-| [height](/comparison/python-net/groupdocs.comparison.options/originalsize/height/) |  |
-| [width](/comparison/python-net/groupdocs.comparison.options/originalsize/width/) |  |
+| [height](/comparison/python-net/groupdocs.comparison.options/originalsize/height/) | The height of the original document. |
+| [width](/comparison/python-net/groupdocs.comparison.options/originalsize/width/) | The width of the original document. |
 
 ### See Also
 * module [`groupdocs.comparison.options`](/comparison/python-net/groupdocs.comparison.options/)

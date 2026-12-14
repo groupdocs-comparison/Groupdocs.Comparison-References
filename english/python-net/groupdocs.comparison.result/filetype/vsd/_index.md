@@ -1,18 +1,17 @@
-﻿---
-title: VSD property
+---
+title: VSD field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Microsoft Visio 2003-2010 Drawing"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/vsd/
 is_root: false
-weight: 1440
+weight: 3290
 ---
 
-## VSD property
 
+## VSD field
 
 Microsoft Visio 2003-2010 Drawing
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

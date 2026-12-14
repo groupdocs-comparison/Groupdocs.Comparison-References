@@ -1,18 +1,17 @@
-﻿---
-title: SBT property
+---
+title: SBT field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "SBT build tool for Scala format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/sbt/
 is_root: false
-weight: 1320
+weight: 4410
 ---
 
-## SBT property
 
+## SBT field
 
 SBT build tool for Scala format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

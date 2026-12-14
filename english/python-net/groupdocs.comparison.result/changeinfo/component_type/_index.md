@@ -1,15 +1,17 @@
 ---
 title: component_type property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The type of changed component."
 type: docs
 url: /python-net/groupdocs.comparison.result/changeinfo/component_type/
 is_root: false
-weight: 2040
+weight: 2060
 ---
 
 
 ## component_type property
+
+The type of changed component.
 
 ### Definition:
 ```python

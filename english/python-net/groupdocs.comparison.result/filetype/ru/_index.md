@@ -1,18 +1,17 @@
-﻿---
-title: RU property
+---
+title: RU field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Rack configuration file format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/ru/
 is_root: false
-weight: 1300
+weight: 4350
 ---
 
-## RU property
 
+## RU field
 
 Rack configuration file format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

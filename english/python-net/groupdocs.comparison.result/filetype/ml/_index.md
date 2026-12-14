@@ -1,18 +1,17 @@
-﻿---
-title: ML property
+---
+title: ML field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Caml Programming Language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/ml/
 is_root: false
-weight: 830
+weight: 3990
 ---
 
-## ML property
 
+## ML field
 
 Caml Programming Language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

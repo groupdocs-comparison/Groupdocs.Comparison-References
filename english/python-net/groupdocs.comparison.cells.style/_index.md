@@ -1,18 +1,17 @@
-﻿---
+---
 title: groupdocs.comparison.cells.style
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Types under groupdocs.comparison.cells.style."
 type: docs
 url: /python-net/groupdocs.comparison.cells.style/
 is_root: false
-weight: 10
+weight: 20
 ---
 
-The namespace provides classes for working with component styles in Cells format file.
+
+Types under `groupdocs.comparison.cells.style`.
 
 ### Enumerations
-| Enumeration | Description |
+| Enum | Description |
 | :- | :- |
-| [`MergeType`](/comparison/python-net/groupdocs.comparison.cells.style/mergetype) | Enumerates the type of cell merge. |
-
-
+| [`MergeType`](/comparison/python-net/groupdocs.comparison.cells.style/mergetype/) |  |

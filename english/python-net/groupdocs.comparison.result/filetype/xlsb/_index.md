@@ -1,18 +1,17 @@
-﻿---
-title: XLSB property
+---
+title: XLSB field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Microsoft Excel Binary Worksheet"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/xlsb/
 is_root: false
-weight: 1500
+weight: 3200
 ---
 
-## XLSB property
 
+## XLSB field
 
 Microsoft Excel Binary Worksheet
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

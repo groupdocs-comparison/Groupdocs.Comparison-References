@@ -1,7 +1,7 @@
 ---
 title: property_name property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The name of the property that was changed."
 type: docs
 url: /python-net/groupdocs.comparison.result/stylechangeinfo/property_name/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2030
 
 
 ## property_name property
+
+The name of the property that was changed.
 
 ### Definition:
 ```python

@@ -1,7 +1,7 @@
 ---
 title: file_author_metadata property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The file author metadata used when MetadataType is set to MetadataType.FILE_AUTHOR."
 type: docs
 url: /python-net/groupdocs.comparison.options/saveoptions/file_author_metadata/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2020
 
 
 ## file_author_metadata property
+
+The file author metadata used when `MetadataType` is set to `MetadataType.FILE_AUTHOR`.
 
 ### Definition:
 ```python

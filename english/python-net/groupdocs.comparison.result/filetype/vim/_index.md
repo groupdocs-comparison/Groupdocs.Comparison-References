@@ -1,18 +1,17 @@
-﻿---
-title: VIM property
+---
+title: VIM field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Vim source code file format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/vim/
 is_root: false
-weight: 1430
+weight: 4490
 ---
 
-## VIM property
 
+## VIM field
 
 Vim source code file format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

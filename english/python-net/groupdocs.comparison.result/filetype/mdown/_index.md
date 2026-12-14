@@ -1,18 +1,17 @@
-﻿---
-title: MDOWN property
+---
+title: MDOWN field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Markdown Language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/mdown/
 is_root: false
-weight: 750
+weight: 3940
 ---
 
-## MDOWN property
 
+## MDOWN field
 
 Markdown Language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

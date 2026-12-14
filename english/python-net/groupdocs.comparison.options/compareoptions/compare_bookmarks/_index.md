@@ -1,7 +1,7 @@
 ---
 title: compare_bookmarks property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The control to turn on comparison of bookmarks in Word format."
 type: docs
 url: /python-net/groupdocs.comparison.options/compareoptions/compare_bookmarks/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2040
 
 
 ## compare_bookmarks property
+
+The control to turn on comparison of bookmarks in Word format.
 
 ### Definition:
 ```python

@@ -1,18 +1,17 @@
-﻿---
-title: CSX property
+---
+title: CSX field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "CSharp script file format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/csx/
 is_root: false
-weight: 260
+weight: 3660
 ---
 
-## CSX property
 
+## CSX field
 
 CSharp script file format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

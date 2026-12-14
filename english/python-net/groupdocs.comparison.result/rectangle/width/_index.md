@@ -1,7 +1,7 @@
 ---
 title: width property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The width of the rectangle."
 type: docs
 url: /python-net/groupdocs.comparison.result/rectangle/width/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2020
 
 
 ## width property
+
+The width of the rectangle.
 
 ### Definition:
 ```python

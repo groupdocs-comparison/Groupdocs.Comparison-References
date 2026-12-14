@@ -1,18 +1,17 @@
-﻿---
-title: SC property
+---
+title: SC field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Scala worksheet format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/sc/
 is_root: false
-weight: 1330
+weight: 4420
 ---
 
-## SC property
 
+## SC field
 
 Scala worksheet format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

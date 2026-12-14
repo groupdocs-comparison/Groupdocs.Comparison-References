@@ -1,7 +1,7 @@
 ---
 title: ILogger class
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Represents a logger interface."
 type: docs
 url: /python-net/groupdocs.comparison.logging/ilogger/
 is_root: false
@@ -11,23 +11,22 @@ weight: 20
 
 ## ILogger class
 
+Represents a logger interface.
+
+The interface defines three logging methods:
+
+- `trace(message)`: Verbose progress messages (page-by-page, change-by-change).
+- `warning(message)`: Recoverable issues (missing fonts substituted, format quirks).
+- `error(message)`: Critical errors that may prevent further processing.
+
 The ILogger type exposes the following members:
 
 ### Methods
 | Method | Description |
 | :- | :- |
-| [_error_string_exception](/comparison/python-net/groupdocs.comparison.logging/ilogger/_error_string_exception/#message-ex) |  |
-| [_trace_string](/comparison/python-net/groupdocs.comparison.logging/ilogger/_trace_string/#message) |  |
-| [_warning_string](/comparison/python-net/groupdocs.comparison.logging/ilogger/_warning_string/#message) |  |
-| [error](/comparison/python-net/groupdocs.comparison.logging/ilogger/error/) |  |
-| [error_file](/comparison/python-net/groupdocs.comparison.logging/ilogger/error_file/) |  |
-| [error_string](/comparison/python-net/groupdocs.comparison.logging/ilogger/error_string/) |  |
-| [trace](/comparison/python-net/groupdocs.comparison.logging/ilogger/trace/) |  |
-| [trace_file](/comparison/python-net/groupdocs.comparison.logging/ilogger/trace_file/) |  |
-| [trace_string](/comparison/python-net/groupdocs.comparison.logging/ilogger/trace_string/) |  |
-| [warning](/comparison/python-net/groupdocs.comparison.logging/ilogger/warning/) |  |
-| [warning_file](/comparison/python-net/groupdocs.comparison.logging/ilogger/warning_file/) |  |
-| [warning_string](/comparison/python-net/groupdocs.comparison.logging/ilogger/warning_string/) |  |
+| [error](/comparison/python-net/groupdocs.comparison.logging/ilogger/error/#message-ex) | Error message. |
+| [trace](/comparison/python-net/groupdocs.comparison.logging/ilogger/trace/#message) | Trace message. |
+| [warning](/comparison/python-net/groupdocs.comparison.logging/ilogger/warning/#message) | Warning message. |
 
 ### See Also
 * module [`groupdocs.comparison.logging`](/comparison/python-net/groupdocs.comparison.logging/)

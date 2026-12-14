@@ -1,18 +1,17 @@
-﻿---
-title: H property
+---
+title: H field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "C-Based header files contain definitions of Functions and Variables"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/h/
 is_root: false
-weight: 540
+weight: 3080
 ---
 
-## H property
 
+## H field
 
 C-Based header files contain definitions of Functions and Variables
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

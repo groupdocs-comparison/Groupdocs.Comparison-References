@@ -1,7 +1,7 @@
 ---
 title: file_type property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The document file type."
 type: docs
 url: /python-net/groupdocs.comparison/document/file_type/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2020
 
 
 ## file_type property
+
+The document file type.
 
 ### Definition:
 ```python

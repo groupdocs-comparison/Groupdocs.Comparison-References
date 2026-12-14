@@ -1,15 +1,17 @@
 ---
 title: Size class
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The document size."
 type: docs
 url: /python-net/groupdocs.comparison.options/size/
 is_root: false
-weight: 240
+weight: 270
 ---
 
 
 ## Size class
+
+The document size.
 
 The Size type exposes the following members:
 
@@ -18,16 +20,11 @@ The Size type exposes the following members:
 | :- | :- |
 | [__init__](/comparison/python-net/groupdocs.comparison.options/size/__init__/) |  |
 
-### Methods
-| Method | Description |
-| :- | :- |
-| [_init_noargs](/comparison/python-net/groupdocs.comparison.options/size/_init_noargs/) |  |
-
 ### Properties
 | Property | Description |
 | :- | :- |
-| [height](/comparison/python-net/groupdocs.comparison.options/size/height/) |  |
-| [width](/comparison/python-net/groupdocs.comparison.options/size/width/) |  |
+| [height](/comparison/python-net/groupdocs.comparison.options/size/height/) | The height of the original document. |
+| [width](/comparison/python-net/groupdocs.comparison.options/size/width/) | The width of the original document. |
 
 ### See Also
 * module [`groupdocs.comparison.options`](/comparison/python-net/groupdocs.comparison.options/)

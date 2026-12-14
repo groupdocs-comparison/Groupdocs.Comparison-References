@@ -1,18 +1,17 @@
-﻿---
-title: GEMSPEC property
+---
+title: GEMSPEC field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Developer file that specifies the attributes of a RubyGems"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/gemspec/
 is_root: false
-weight: 470
+weight: 4330
 ---
 
-## GEMSPEC property
 
+## GEMSPEC field
 
 Developer file that specifies the attributes of a RubyGems
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

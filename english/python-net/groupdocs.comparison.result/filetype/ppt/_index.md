@@ -1,18 +1,17 @@
-﻿---
-title: PPT property
+---
+title: PPT field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Microsoft PowerPoint 97-2003 Presentation"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/ppt/
 is_root: false
-weight: 1150
+weight: 3270
 ---
 
-## PPT property
 
+## PPT field
 
 Microsoft PowerPoint 97-2003 Presentation
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

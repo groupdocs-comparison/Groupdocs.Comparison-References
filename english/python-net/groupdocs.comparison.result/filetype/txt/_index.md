@@ -1,18 +1,17 @@
-﻿---
-title: TXT property
+---
+title: TXT field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Plain Text Document"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/txt/
 is_root: false
-weight: 1400
+weight: 3400
 ---
 
-## TXT property
 
+## TXT field
 
 Plain Text Document
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

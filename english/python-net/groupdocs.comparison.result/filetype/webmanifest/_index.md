@@ -1,18 +1,17 @@
-﻿---
-title: WEBMANIFEST property
+---
+title: WEBMANIFEST field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Manifest file includes information about the app"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/webmanifest/
 is_root: false
-weight: 1480
+weight: 3830
 ---
 
-## WEBMANIFEST property
 
+## WEBMANIFEST field
 
 Manifest file includes information about the app
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

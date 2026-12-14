@@ -1,17 +1,18 @@
-﻿---
+---
 title: common_handler property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The property indicates whether to apply one action for all revisions."
 type: docs
 url: /python-net/groupdocs.comparison.words.revision/applyrevisionoptions/common_handler/
 is_root: false
-weight: 40
+weight: 2020
 ---
+
 
 ## common_handler property
 
+The property indicates whether to apply one action for all revisions.
 
-Indicates whether to apply one action for all revisions
 ### Definition:
 ```python
 @property
@@ -23,6 +24,4 @@ def common_handler(self, value):
 ```
 
 ### See Also
-* module [`groupdocs.comparison.words.revision`](../../)
-* class [`ApplyRevisionOptions`](/comparison/python-net/groupdocs.comparison.words.revision/applyrevisionoptions)
-* class [`RevisionAction`](/comparison/python-net/groupdocs.comparison.words.revision/revisionaction)
+* class [`ApplyRevisionOptions`](/comparison/python-net/groupdocs.comparison.words.revision/applyrevisionoptions/)

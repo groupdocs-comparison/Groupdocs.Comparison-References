@@ -1,18 +1,17 @@
-﻿---
-title: PODSPEC property
+---
+title: PODSPEC field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Ruby build settings format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/podspec/
 is_root: false
-weight: 1100
+weight: 4360
 ---
 
-## PODSPEC property
 
+## PODSPEC field
 
 Ruby build settings format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

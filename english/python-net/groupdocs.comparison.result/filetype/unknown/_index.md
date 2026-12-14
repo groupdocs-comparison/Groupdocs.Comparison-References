@@ -1,18 +1,17 @@
-﻿---
-title: UNKNOWN property
+---
+title: UNKNOWN field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Unknown type"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/unknown/
 is_root: false
-weight: 1410
+weight: 3010
 ---
 
-## UNKNOWN property
 
+## UNKNOWN field
 
 Unknown type
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

@@ -1,18 +1,17 @@
-﻿---
-title: ODT property
+---
+title: ODT field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "OpenDocument Text"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/odt/
 is_root: false
-weight: 920
+weight: 3340
 ---
 
-## ODT property
 
+## ODT field
 
 OpenDocument Text
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

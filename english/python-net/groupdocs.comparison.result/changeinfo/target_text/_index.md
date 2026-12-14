@@ -1,15 +1,17 @@
 ---
 title: target_text property
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "The changed text of the target document."
 type: docs
 url: /python-net/groupdocs.comparison.result/changeinfo/target_text/
 is_root: false
-weight: 2090
+weight: 2120
 ---
 
 
 ## target_text property
+
+The changed text of the target document.
 
 ### Definition:
 ```python

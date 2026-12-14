@@ -1,18 +1,17 @@
-﻿---
-title: MJS property
+---
+title: MJS field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Extension for EcmaScript (ES) module files"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/mjs/
 is_root: false
-weight: 800
+weight: 3770
 ---
 
-## MJS property
 
+## MJS field
 
 Extension for EcmaScript (ES) module files
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

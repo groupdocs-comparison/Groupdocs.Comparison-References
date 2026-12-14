@@ -1,18 +1,17 @@
-﻿---
-title: XLS property
+---
+title: XLS field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Microsoft Excel 97-2003 Worksheet"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/xls/
 is_root: false
-weight: 1490
+weight: 3160
 ---
 
-## XLS property
 
+## XLS field
 
 Microsoft Excel 97-2003 Worksheet
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

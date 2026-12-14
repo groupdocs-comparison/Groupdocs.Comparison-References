@@ -1,18 +1,17 @@
-﻿---
-title: DOT property
+---
+title: DOT field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Microsoft Word 97-2003 Template"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/dot/
 is_root: false
-weight: 360
+weight: 3130
 ---
 
-## DOT property
 
+## DOT field
 
 Microsoft Word 97-2003 Template
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

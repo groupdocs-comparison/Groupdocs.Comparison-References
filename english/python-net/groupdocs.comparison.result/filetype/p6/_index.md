@@ -1,18 +1,17 @@
-﻿---
-title: P6 property
+---
+title: P6 field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Perl Programming Language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/p6/
 is_root: false
-weight: 960
+weight: 4130
 ---
 
-## P6 property
 
+## P6 field
 
 Perl Programming Language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

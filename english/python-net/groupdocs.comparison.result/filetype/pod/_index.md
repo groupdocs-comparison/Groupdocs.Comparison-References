@@ -1,18 +1,17 @@
-﻿---
-title: POD property
+---
+title: POD field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Perl lightweight markup language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/pod/
 is_root: false
-weight: 1090
+weight: 4100
 ---
 
-## POD property
 
+## POD field
 
 Perl lightweight markup language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

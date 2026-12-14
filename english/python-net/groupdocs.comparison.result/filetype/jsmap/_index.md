@@ -1,18 +1,17 @@
-﻿---
-title: JSMAP property
+---
+title: JSMAP field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "JSON file that contains information on how to translate code back to source code"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/jsmap/
 is_root: false
-weight: 670
+weight: 3840
 ---
 
-## JSMAP property
 
+## JSMAP field
 
 JSON file that contains information on how to translate code back to source code
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

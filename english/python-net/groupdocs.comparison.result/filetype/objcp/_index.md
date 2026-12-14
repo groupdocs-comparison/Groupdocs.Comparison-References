@@ -1,18 +1,17 @@
-﻿---
-title: OBJCP property
+---
+title: OBJCP field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Objective-C++ Programming Language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/objcp/
 is_root: false
-weight: 890
+weight: 4020
 ---
 
-## OBJCP property
 
+## OBJCP field
 
 Objective-C++ Programming Language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

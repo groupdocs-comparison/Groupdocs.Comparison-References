@@ -1,18 +1,17 @@
-﻿---
-title: PYI property
+---
+title: PYI field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Python Interface file format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/pyi/
 is_root: false
-weight: 1200
+weight: 4270
 ---
 
-## PYI property
 
+## PYI field
 
 Python Interface file format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

@@ -1,18 +1,17 @@
-﻿---
-title: MARKDN property
+---
+title: MARKDN field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "Markdown Language format"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/markdn/
 is_root: false
-weight: 720
+weight: 3960
 ---
 
-## MARKDN property
 
+## MARKDN field
 
 Markdown Language format
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)

@@ -1,18 +1,17 @@
-﻿---
-title: JSHINTRC property
+---
+title: JSHINTRC field
 second_title: GroupDocs.Comparison for Python via .NET API References
-description: 
+description: "JavaScript code quality tool"
 type: docs
 url: /python-net/groupdocs.comparison.result/filetype/jshintrc/
 is_root: false
-weight: 660
+weight: 3810
 ---
 
-## JSHINTRC property
 
+## JSHINTRC field
 
 JavaScript code quality tool
 
 ### See Also
-* module [`groupdocs.comparison.result`](../../)
-* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype)
+* class [`FileType`](/comparison/python-net/groupdocs.comparison.result/filetype/)
