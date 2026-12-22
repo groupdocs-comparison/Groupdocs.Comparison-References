@@ -3,7 +3,7 @@ title: NewValue
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Gets or Sets the new value of property.
 type: docs
-weight: 20
+weight: 30
 url: /net/groupdocs.comparison.result/stylechangeinfo/newvalue/
 ---
 

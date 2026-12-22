@@ -25,6 +25,7 @@ public sealed class StyleChangeInfo : IEquatable<StyleChangeInfo>
 
 | Name | Description |
 | --- | --- |
+| [ComparisonAction](../../groupdocs.comparison.result/stylechangeinfo/comparisonaction) { get; set; } | Action for this single property. When any property of a change has an action other than None, these per-property actions are applied instead of the action set on the owning [`ChangeInfo`](../changeinfo), and properties left as None stay changed. |
 | [NewValue](../../groupdocs.comparison.result/stylechangeinfo/newvalue) { get; set; } | Gets or Sets the new value of property. |
 | [OldValue](../../groupdocs.comparison.result/stylechangeinfo/oldvalue) { get; set; } | Gets or Sets the old value of property. |
 | [PropertyName](../../groupdocs.comparison.result/stylechangeinfo/propertyname) { get; set; } | Gets or Sets the name of the property that was changed. |

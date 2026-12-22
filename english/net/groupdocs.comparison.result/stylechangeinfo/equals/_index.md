@@ -3,7 +3,7 @@ title: Equals
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Equivalence check with object.
 type: docs
-weight: 50
+weight: 60
 url: /net/groupdocs.comparison.result/stylechangeinfo/equals/
 ---
 

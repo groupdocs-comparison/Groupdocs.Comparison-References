@@ -3,7 +3,7 @@ title: OldValue
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Gets or Sets the old value of property.
 type: docs
-weight: 30
+weight: 40
 url: /net/groupdocs.comparison.result/stylechangeinfo/oldvalue/
 ---
 

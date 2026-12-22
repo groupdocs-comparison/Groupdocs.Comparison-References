@@ -3,7 +3,7 @@ title: GetHashCode
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Generates a hash code for the current StyleChangeInfo instance.
 type: docs
-weight: 60
+weight: 70
 url: /net/groupdocs.comparison.result/stylechangeinfo/gethashcode/
 ---
 

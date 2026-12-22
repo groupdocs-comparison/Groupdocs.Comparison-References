@@ -3,7 +3,7 @@ title: PropertyName
 second_title: GroupDocs.Comparison for .NET API Reference
 description: Gets or Sets the name of the property that was changed.
 type: docs
-weight: 40
+weight: 50
 url: /net/groupdocs.comparison.result/stylechangeinfo/propertyname/
 ---
 
