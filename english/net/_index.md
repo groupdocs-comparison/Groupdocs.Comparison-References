@@ -6,7 +6,6 @@ url: /net/
 description: GroupDocs.Comparison for .NET API References contain examples, code snippets, and API documentation. It provides namespaces, classes, interfaces, and other API details.
 is_root: true
 version: "26.12"
-staged_at: "2026-12-22T18:17:43Z"
 ---
 
 ## Namespaces
